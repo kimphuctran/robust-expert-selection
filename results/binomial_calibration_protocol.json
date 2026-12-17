@@ -1,0 +1,10 @@
+{
+  "calibration_orders": "calibration_orders.json",
+  "sampling_protocol": "calibration_protocol.json",
+  "same_calibration_environments_and_multinomial_draws_as_hoeffding": true,
+  "delta_for_joint_cells": 0.005,
+  "delta_for_context": 0.005,
+  "per_cell_interval_failure": 1.6025641025641026e-05,
+  "per_context_interval_failure": 0.0001282051282051282,
+  "algorithm": "Exact two-sided Clopper-Pearson intervals; maximum mechanism divergence over clipped-simplex vertices; maximum binary context divergence at interval endpoints."
+}

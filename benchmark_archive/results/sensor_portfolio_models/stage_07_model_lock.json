@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "phase": "development",
+  "created_utc": "2026-11-27T15:00:28.346205+00:00",
+  "protocol_sha256": "6b25fd4f9b63e4fa836750d4e261590274e465dacfa6f93275cc45f8251c8f07",
+  "models": [
+    {
+      "stage": 7,
+      "model": "cumulative_rbf",
+      "n_fit": 4869,
+      "batch_counts": {
+        "1": 445,
+        "2": 1244,
+        "3": 1586,
+        "4": 96,
+        "5": 118,
+        "6": 1380
+      },
+      "classes_present": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "training_ids_sha256": "5071f0884af731ae63ba3e122dd362bea64cea89251479c8663814aa0c62789e"
+    },
+    {
+      "stage": 7,
+      "model": "rolling2_rbf",
+      "n_fit": 1498,
+      "batch_counts": {
+        "5": 118,
+        "6": 1380
+      },
+      "classes_present": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "training_ids_sha256": "86e44bf710566c5c223af0db44161365bd6752d55075f609ba94aa2c70c6cf74"
+    },
+    {
+      "stage": 7,
+      "model": "rolling4_rbf",
+      "n_fit": 3180,
+      "batch_counts": {
+        "3": 1586,
+        "4": 96,
+        "5": 118,
+        "6": 1380
+      },
+      "classes_present": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "training_ids_sha256": "1439ea94106c55483282c2f15d7edfd786b0b0c4453cd1d6265bd498f14eed4b"
+    },
+    {
+      "stage": 7,
+      "model": "cumulative_linear",
+      "n_fit": 4869,
+      "batch_counts": {
+        "1": 445,
+        "2": 1244,
+        "3": 1586,
+        "4": 96,
+        "5": 118,
+        "6": 1380
+      },
+      "classes_present": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "training_ids_sha256": "5071f0884af731ae63ba3e122dd362bea64cea89251479c8663814aa0c62789e"
+    },
+    {
+      "stage": 7,
+      "model": "cumulative_trees",
+      "n_fit": 4869,
+      "batch_counts": {
+        "1": 445,
+        "2": 1244,
+        "3": 1586,
+        "4": 96,
+        "5": 118,
+        "6": 1380
+      },
+      "classes_present": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "training_ids_sha256": "5071f0884af731ae63ba3e122dd362bea64cea89251479c8663814aa0c62789e"
+    }
+  ],
+  "n_past_design": 531,
+  "n_past_audit": 533,
+  "n_unique_fitting_labels": 4869,
+  "n_unique_historical_labels": 5933,
+  "audit_ids_sha256": "0f51eba8da02b29e7c56d2830603b25028100596a4fb09bf0fe4184b8972d4dd",
+  "design_ids_sha256": "98f879d16c92e4cdcfa4074f956a606501d189d946615957da854b6e301988e5",
+  "reference_sha256": "38b7190a1abd4dad47368aea14fe4423d22648460b6a20713d22184359334206",
+  "training_ids_sha256": "cf3b4f7cebba3b9f1b170fa92224e8a2a0e126ea980f4c0e1d1e1f4327ea9cbc",
+  "next_batch_not_parsed": true,
+  "single_expert_selector_sha256": null
+}

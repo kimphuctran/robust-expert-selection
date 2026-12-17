@@ -1,0 +1,9 @@
+{
+  "source_rows": 80,
+  "report_rows": 100,
+  "methods": 20,
+  "pooled_n": 4364,
+  "equal_batch_rows_are_unweighted_means_not_new_observations": true,
+  "primary_reference_window": 2,
+  "scope": "Expected randomized loss; past-reference bounds and future observed loss are separate quantities."
+}

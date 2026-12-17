@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "stage": 4,
+      "phase": "development",
+      "candidate_locked_before_current_batch_parsed": true,
+      "audit_excluded_from_all_fit": true,
+      "design_excluded_from_all_fit": true,
+      "audit_design_disjoint": true,
+      "all_model_training_batches_strictly_past": true,
+      "all_prediction_ids_unique": true,
+      "paired_cost_recomputes": true,
+      "finite_raw_margins": true,
+      "elapsed_seconds": 6.70935552499941
+    },
+    {
+      "stage": 5,
+      "phase": "development",
+      "candidate_locked_before_current_batch_parsed": true,
+      "audit_excluded_from_all_fit": true,
+      "design_excluded_from_all_fit": true,
+      "audit_design_disjoint": true,
+      "all_model_training_batches_strictly_past": true,
+      "all_prediction_ids_unique": true,
+      "paired_cost_recomputes": true,
+      "finite_raw_margins": true,
+      "elapsed_seconds": 6.91120843599856
+    },
+    {
+      "stage": 6,
+      "phase": "development",
+      "candidate_locked_before_current_batch_parsed": true,
+      "audit_excluded_from_all_fit": true,
+      "design_excluded_from_all_fit": true,
+      "audit_design_disjoint": true,
+      "all_model_training_batches_strictly_past": true,
+      "all_prediction_ids_unique": true,
+      "paired_cost_recomputes": true,
+      "finite_raw_margins": true,
+      "elapsed_seconds": 7.115303176000452
+    },
+    {
+      "stage": 7,
+      "phase": "development",
+      "candidate_locked_before_current_batch_parsed": true,
+      "audit_excluded_from_all_fit": true,
+      "design_excluded_from_all_fit": true,
+      "audit_design_disjoint": true,
+      "all_model_training_batches_strictly_past": true,
+      "all_prediction_ids_unique": true,
+      "paired_cost_recomputes": true,
+      "finite_raw_margins": true,
+      "elapsed_seconds": 10.951489110000693
+    }
+  ],
+  "runtime_seconds": 32.006717033000314,
+  "all_checks_pass": true,
+  "script_sha256": "fbb5c40acaf5e0658f67c6b917463d833ba8d6c18e4d8eadf59cce78f3fffd75",
+  "protocol_sha256": "6b25fd4f9b63e4fa836750d4e261590274e465dacfa6f93275cc45f8251c8f07"
+}

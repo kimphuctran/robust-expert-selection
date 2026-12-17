@@ -1,0 +1,662 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-11-26",
+  "verification": "Archives acquired from official URLs and SHA256 checked; counts and duplicate audits computed locally. CivilComments archive hash independently matched the official checksum file.",
+  "datasets": {
+    "gas": {
+      "dataset": "UCI Gas Sensor Array Drift Dataset (224)",
+      "download_url": "https://archive.ics.uci.edu/static/public/224/gas+sensor+array+drift+dataset.zip",
+      "dataset_doi": "10.24432/C5RP6W",
+      "archive_sha256": "91e8f466f202e7a093d657673ce47311c3e90416f7df3057966058961c351fe4",
+      "batches": [
+        {
+          "batch": 1,
+          "n": 445,
+          "class_counts": {
+            "1": 90,
+            "2": 98,
+            "3": 83,
+            "4": 30,
+            "5": 70,
+            "6": 74
+          },
+          "sha256": "f346beee8e0c5e31ac5961845b6d96a70dc1ccf799481592fb2f0d96a81952e6"
+        },
+        {
+          "batch": 2,
+          "n": 1244,
+          "class_counts": {
+            "1": 164,
+            "2": 334,
+            "3": 100,
+            "4": 109,
+            "5": 532,
+            "6": 5
+          },
+          "sha256": "07f7e94a9bf4377240f9b230d20c750932fc785d4766b6a4b7fc370a035c825a"
+        },
+        {
+          "batch": 3,
+          "n": 1586,
+          "class_counts": {
+            "1": 365,
+            "2": 490,
+            "3": 216,
+            "4": 240,
+            "5": 275
+          },
+          "sha256": "a4c7a1a6744df32f0ca139c75c3b4dade7cc99f57a7785d28cb0f62577dd2061"
+        },
+        {
+          "batch": 4,
+          "n": 161,
+          "class_counts": {
+            "1": 64,
+            "2": 43,
+            "3": 12,
+            "4": 30,
+            "5": 12
+          },
+          "sha256": "bd76f86be34ffe89f46a27c6fc2b5b8c6ebfcf984dff4b3e5befc76d98034b7f"
+        },
+        {
+          "batch": 5,
+          "n": 197,
+          "class_counts": {
+            "1": 28,
+            "2": 40,
+            "3": 20,
+            "4": 46,
+            "5": 63
+          },
+          "sha256": "3f95cb6e4a39a94bbacd2f1984f1754c9fb5eb3221812975ad70edbcea7abaec"
+        },
+        {
+          "batch": 6,
+          "n": 2300,
+          "class_counts": {
+            "1": 514,
+            "2": 574,
+            "3": 110,
+            "4": 29,
+            "5": 606,
+            "6": 467
+          },
+          "sha256": "83348c504105a5aa5264d1209f2a5d7ba7d9c8bcae60290395f201ac4708ff95"
+        },
+        {
+          "batch": 7,
+          "n": 3613,
+          "class_counts": {
+            "1": 649,
+            "2": 662,
+            "3": 360,
+            "4": 744,
+            "5": 630,
+            "6": 568
+          },
+          "sha256": "3168cb56d5c9bc29c36184e2e73c9f3474adb3c4a893b1ce0d88b6c47698cfdb"
+        },
+        {
+          "batch": 8,
+          "n": 294,
+          "class_counts": {
+            "1": 30,
+            "2": 30,
+            "3": 40,
+            "4": 33,
+            "5": 143,
+            "6": 18
+          },
+          "sha256": "296346b932893ea18c513e23ac5b660f35e1c499fde8254d4804a2ce8a1b4ca7"
+        },
+        {
+          "batch": 9,
+          "n": 470,
+          "class_counts": {
+            "1": 61,
+            "2": 55,
+            "3": 100,
+            "4": 75,
+            "5": 78,
+            "6": 101
+          },
+          "sha256": "e019f11f4fa8336ab1f41f7503eb456b3679da0a84eb8032fe6cef90f0547826"
+        },
+        {
+          "batch": 10,
+          "n": 3600,
+          "class_counts": {
+            "1": 600,
+            "2": 600,
+            "3": 600,
+            "4": 600,
+            "5": 600,
+            "6": 600
+          },
+          "sha256": "30011067c7c05c2b01038f84c73af0c6f1820b622fa2b0ad89111cb4c649f791"
+        }
+      ],
+      "audit": {
+        "non_dense_or_malformed_rows": [],
+        "duplicated_feature_groups": 0,
+        "cross_batch_duplicate_feature_groups": 0
+      },
+      "acquired_on": "2026-11-26",
+      "archive_bytes": 9989262,
+      "relative_output_directory": "gas_sensor_drift_uci224",
+      "official_record": "https://archive.ics.uci.edu/dataset/224/gas",
+      "license_current_metadata": "CC BY 4.0",
+      "license_legacy_description": "Research-only; commercial purposes excluded",
+      "original_paper_doi": "10.1016/j.snb.2012.01.074",
+      "data_article_doi": "10.1016/j.dib.2015.01.003",
+      "official_train_validation_test_split": null,
+      "months_by_batch": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          3,
+          4,
+          8,
+          9,
+          10
+        ],
+        "3": [
+          11,
+          12,
+          13
+        ],
+        "4": [
+          14,
+          15
+        ],
+        "5": [
+          16
+        ],
+        "6": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "7": [
+          21
+        ],
+        "8": [
+          22,
+          23
+        ],
+        "9": [
+          24,
+          30
+        ],
+        "10": [
+          36
+        ]
+      }
+    },
+    "civilcomments": {
+      "rows": 448000,
+      "split_counts": {
+        "train": 269038,
+        "test": 133782,
+        "val": 45180
+      },
+      "columns": [
+        "id",
+        "comment_text",
+        "split",
+        "created_date",
+        "publication_id",
+        "parent_id",
+        "article_id",
+        "rating",
+        "funny",
+        "wow",
+        "sad",
+        "likes",
+        "disagree",
+        "toxicity",
+        "severe_toxicity",
+        "obscene",
+        "sexual_explicit",
+        "identity_attack",
+        "insult",
+        "threat",
+        "male",
+        "female",
+        "transgender",
+        "other_gender",
+        "heterosexual",
+        "homosexual_gay_or_lesbian",
+        "bisexual",
+        "other_sexual_orientation",
+        "christian",
+        "jewish",
+        "muslim",
+        "hindu",
+        "buddhist",
+        "atheist",
+        "other_religion",
+        "black",
+        "white",
+        "asian",
+        "latino",
+        "other_race_or_ethnicity",
+        "physical_disability",
+        "intellectual_or_learning_disability",
+        "psychiatric_or_mental_illness",
+        "other_disability",
+        "identity_annotator_count",
+        "toxicity_annotator_count",
+        "LGBTQ",
+        "other_religions",
+        "asian_latino_etc",
+        "disability_any",
+        "identity_any",
+        "num_identities",
+        "more_than_one_identity",
+        "na_gender",
+        "na_orientation",
+        "na_religion",
+        "na_race",
+        "na_disability"
+      ],
+      "missing_by_column": {
+        "id": 0,
+        "comment_text": 2,
+        "split": 0,
+        "created_date": 0,
+        "publication_id": 0,
+        "parent_id": 188284,
+        "article_id": 0,
+        "rating": 0,
+        "funny": 0,
+        "wow": 0,
+        "sad": 0,
+        "likes": 0,
+        "disagree": 0,
+        "toxicity": 0,
+        "severe_toxicity": 0,
+        "obscene": 0,
+        "sexual_explicit": 0,
+        "identity_attack": 0,
+        "insult": 0,
+        "threat": 0,
+        "male": 0,
+        "female": 0,
+        "transgender": 0,
+        "other_gender": 0,
+        "heterosexual": 0,
+        "homosexual_gay_or_lesbian": 0,
+        "bisexual": 0,
+        "other_sexual_orientation": 0,
+        "christian": 0,
+        "jewish": 0,
+        "muslim": 0,
+        "hindu": 0,
+        "buddhist": 0,
+        "atheist": 0,
+        "other_religion": 0,
+        "black": 0,
+        "white": 0,
+        "asian": 0,
+        "latino": 0,
+        "other_race_or_ethnicity": 0,
+        "physical_disability": 0,
+        "intellectual_or_learning_disability": 0,
+        "psychiatric_or_mental_illness": 0,
+        "other_disability": 0,
+        "identity_annotator_count": 0,
+        "toxicity_annotator_count": 0,
+        "LGBTQ": 0,
+        "other_religions": 0,
+        "asian_latino_etc": 0,
+        "disability_any": 0,
+        "identity_any": 0,
+        "num_identities": 0,
+        "more_than_one_identity": 0,
+        "na_gender": 0,
+        "na_orientation": 0,
+        "na_religion": 0,
+        "na_race": 0,
+        "na_disability": 0
+      },
+      "unique_row_index": true,
+      "duplicated_comments": 2706,
+      "official_groups": [
+        {
+          "split": "train",
+          "identity": "male",
+          "label": 0,
+          "n": 25373
+        },
+        {
+          "split": "train",
+          "identity": "male",
+          "label": 1,
+          "n": 4437
+        },
+        {
+          "split": "train",
+          "identity": "female",
+          "label": 0,
+          "n": 31282
+        },
+        {
+          "split": "train",
+          "identity": "female",
+          "label": 1,
+          "n": 4962
+        },
+        {
+          "split": "train",
+          "identity": "LGBTQ",
+          "label": 0,
+          "n": 6155
+        },
+        {
+          "split": "train",
+          "identity": "LGBTQ",
+          "label": 1,
+          "n": 2265
+        },
+        {
+          "split": "train",
+          "identity": "christian",
+          "label": 0,
+          "n": 24292
+        },
+        {
+          "split": "train",
+          "identity": "christian",
+          "label": 1,
+          "n": 2446
+        },
+        {
+          "split": "train",
+          "identity": "muslim",
+          "label": 0,
+          "n": 10829
+        },
+        {
+          "split": "train",
+          "identity": "muslim",
+          "label": 1,
+          "n": 3125
+        },
+        {
+          "split": "train",
+          "identity": "other_religions",
+          "label": 0,
+          "n": 5541
+        },
+        {
+          "split": "train",
+          "identity": "other_religions",
+          "label": 1,
+          "n": 1003
+        },
+        {
+          "split": "train",
+          "identity": "black",
+          "label": 0,
+          "n": 6785
+        },
+        {
+          "split": "train",
+          "identity": "black",
+          "label": 1,
+          "n": 3111
+        },
+        {
+          "split": "train",
+          "identity": "white",
+          "label": 0,
+          "n": 12016
+        },
+        {
+          "split": "train",
+          "identity": "white",
+          "label": 1,
+          "n": 4682
+        },
+        {
+          "split": "val",
+          "identity": "male",
+          "label": 0,
+          "n": 4050
+        },
+        {
+          "split": "val",
+          "identity": "male",
+          "label": 1,
+          "n": 715
+        },
+        {
+          "split": "val",
+          "identity": "female",
+          "label": 0,
+          "n": 5120
+        },
+        {
+          "split": "val",
+          "identity": "female",
+          "label": 1,
+          "n": 771
+        },
+        {
+          "split": "val",
+          "identity": "LGBTQ",
+          "label": 0,
+          "n": 1099
+        },
+        {
+          "split": "val",
+          "identity": "LGBTQ",
+          "label": 1,
+          "n": 358
+        },
+        {
+          "split": "val",
+          "identity": "christian",
+          "label": 0,
+          "n": 4166
+        },
+        {
+          "split": "val",
+          "identity": "christian",
+          "label": 1,
+          "n": 384
+        },
+        {
+          "split": "val",
+          "identity": "muslim",
+          "label": 0,
+          "n": 1598
+        },
+        {
+          "split": "val",
+          "identity": "muslim",
+          "label": 1,
+          "n": 512
+        },
+        {
+          "split": "val",
+          "identity": "other_religions",
+          "label": 0,
+          "n": 824
+        },
+        {
+          "split": "val",
+          "identity": "other_religions",
+          "label": 1,
+          "n": 162
+        },
+        {
+          "split": "val",
+          "identity": "black",
+          "label": 0,
+          "n": 1119
+        },
+        {
+          "split": "val",
+          "identity": "black",
+          "label": 1,
+          "n": 533
+        },
+        {
+          "split": "val",
+          "identity": "white",
+          "label": 0,
+          "n": 2015
+        },
+        {
+          "split": "val",
+          "identity": "white",
+          "label": 1,
+          "n": 852
+        },
+        {
+          "split": "test",
+          "identity": "male",
+          "label": 0,
+          "n": 12092
+        },
+        {
+          "split": "test",
+          "identity": "male",
+          "label": 1,
+          "n": 2203
+        },
+        {
+          "split": "test",
+          "identity": "female",
+          "label": 0,
+          "n": 14179
+        },
+        {
+          "split": "test",
+          "identity": "female",
+          "label": 1,
+          "n": 2270
+        },
+        {
+          "split": "test",
+          "identity": "LGBTQ",
+          "label": 0,
+          "n": 3210
+        },
+        {
+          "split": "test",
+          "identity": "LGBTQ",
+          "label": 1,
+          "n": 1216
+        },
+        {
+          "split": "test",
+          "identity": "christian",
+          "label": 0,
+          "n": 12101
+        },
+        {
+          "split": "test",
+          "identity": "christian",
+          "label": 1,
+          "n": 1260
+        },
+        {
+          "split": "test",
+          "identity": "muslim",
+          "label": 0,
+          "n": 5355
+        },
+        {
+          "split": "test",
+          "identity": "muslim",
+          "label": 1,
+          "n": 1627
+        },
+        {
+          "split": "test",
+          "identity": "other_religions",
+          "label": 0,
+          "n": 2980
+        },
+        {
+          "split": "test",
+          "identity": "other_religions",
+          "label": 1,
+          "n": 520
+        },
+        {
+          "split": "test",
+          "identity": "black",
+          "label": 0,
+          "n": 3335
+        },
+        {
+          "split": "test",
+          "identity": "black",
+          "label": 1,
+          "n": 1537
+        },
+        {
+          "split": "test",
+          "identity": "white",
+          "label": 0,
+          "n": 5723
+        },
+        {
+          "split": "test",
+          "identity": "white",
+          "label": 1,
+          "n": 2246
+        }
+      ],
+      "archive_sha256": "cfc65ff0cfc9e91f9afd2856d2212076ebb94deebfb6c5a1b2a32ccd97149b5f",
+      "download_url": "https://huggingface.co/datasets/pangwei/wilds-civilcomments/resolve/9f6125cf264d61ea1ea19937f430900077b6bdfb/civilcomments_v1.0.tar.gz",
+      "article_counts": {
+        "train": 41649,
+        "val": 6981,
+        "test": 20943
+      },
+      "article_overlap_counts": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "cross_split_duplicated_text_counts": {
+        "train_val": 177,
+        "train_test": 477,
+        "val_test": 123
+      },
+      "test_rows_text_seen_train": 717,
+      "val_rows_text_seen_train": 225,
+      "acquired_on": "2026-11-26",
+      "dataset": "CivilComments-WILDS",
+      "version": "1.0",
+      "relative_output_directory": "civilcomments_v1.0",
+      "csv_file": "all_data_with_identities.csv",
+      "csv_bytes": 272774548,
+      "csv_sha256": "5fbf41b9903e6a8f78a3c2e5ea3a659621336538a48c1be8d051d50082b5af79",
+      "archive_bytes": 90910086,
+      "license": "CC0 1.0",
+      "official_source": "https://github.com/p-lambda/wilds/blob/main/wilds/datasets/civilcomments_dataset.py",
+      "official_mirror": "https://huggingface.co/datasets/pangwei/wilds-civilcomments",
+      "official_checksum_url": "https://huggingface.co/datasets/pangwei/wilds-civilcomments/resolve/9f6125cf264d61ea1ea19937f430900077b6bdfb/SHA256SUMS",
+      "toxicity_threshold": 0.5,
+      "identity_threshold": 0.5,
+      "missing_text_handling": "Replace the two missing text entries with the empty string; retain all official split rows",
+      "prediction_time_metadata_policy": "Do not use ground-truth identity or toxicity annotations as prediction or routing inputs",
+      "official_group_metric": "Minimum accuracy over eight identity-present groups crossed with binary label; 16 overlapping groups",
+      "missing_text_split_counts": {
+        "train": 1,
+        "val": 0,
+        "test": 1
+      }
+    }
+  }
+}

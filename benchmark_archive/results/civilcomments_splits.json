@@ -1,0 +1,10 @@
+{
+  "train": 269038,
+  "gate": 22947,
+  "audit": 22233,
+  "test": 133782,
+  "gate_articles": 3517,
+  "audit_articles": 3464,
+  "test_articles": 20943,
+  "test_seen_training_text": 717
+}

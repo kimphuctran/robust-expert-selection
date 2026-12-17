@@ -1,0 +1,12 @@
+{
+  "all_expected_gates_in_unit_interval": true,
+  "structural_agreement_delta_zero": true,
+  "source_design_audit_target_disjoint_batches": true,
+  "all_inductive_comparators_development_coverage_matched": true,
+  "all_transductive_pooled_coverages_matched": true,
+  "all_transductive_disagreement_coverages_matched": true,
+  "all_equal_budget_class_histograms_match": true,
+  "elapsed_seconds": 25.423102617263794,
+  "protocol_sha256": "734544c3f2218e0e75b66d1f819b27f70470742525f20680244594dda13e8e48",
+  "frozen_designs_sha256": "51041eb9cb584f66adc96adf3072d29a78b1ab3c0826b4ed3d9c41f63bea94c9"
+}

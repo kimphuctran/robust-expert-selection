@@ -1,0 +1,115 @@
+{
+  "stage": 5,
+  "phase": "development",
+  "created_utc": "2026-11-27T15:00:10.882378+00:00",
+  "protocol_sha256": "6b25fd4f9b63e4fa836750d4e261590274e465dacfa6f93275cc45f8251c8f07",
+  "models": [
+    {
+      "stage": 5,
+      "model": "cumulative_rbf",
+      "n_fit": 3371,
+      "batch_counts": {
+        "1": 445,
+        "2": 1244,
+        "3": 1586,
+        "4": 96
+      },
+      "classes_present": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "training_ids_sha256": "8bec7b39b12566c35d774f1382b7f62ad2d95585ebad56d7126b01b9b2fcbfb4"
+    },
+    {
+      "stage": 5,
+      "model": "rolling2_rbf",
+      "n_fit": 1682,
+      "batch_counts": {
+        "3": 1586,
+        "4": 96
+      },
+      "classes_present": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "training_ids_sha256": "60a139bd6e50b7b88a9d083d51059d629ed2c764e1479428fee2884ae3c599c4"
+    },
+    {
+      "stage": 5,
+      "model": "rolling4_rbf",
+      "n_fit": 3371,
+      "batch_counts": {
+        "1": 445,
+        "2": 1244,
+        "3": 1586,
+        "4": 96
+      },
+      "classes_present": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "training_ids_sha256": "8bec7b39b12566c35d774f1382b7f62ad2d95585ebad56d7126b01b9b2fcbfb4"
+    },
+    {
+      "stage": 5,
+      "model": "cumulative_linear",
+      "n_fit": 3371,
+      "batch_counts": {
+        "1": 445,
+        "2": 1244,
+        "3": 1586,
+        "4": 96
+      },
+      "classes_present": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "training_ids_sha256": "8bec7b39b12566c35d774f1382b7f62ad2d95585ebad56d7126b01b9b2fcbfb4"
+    },
+    {
+      "stage": 5,
+      "model": "cumulative_trees",
+      "n_fit": 3371,
+      "batch_counts": {
+        "1": 445,
+        "2": 1244,
+        "3": 1586,
+        "4": 96
+      },
+      "classes_present": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "training_ids_sha256": "8bec7b39b12566c35d774f1382b7f62ad2d95585ebad56d7126b01b9b2fcbfb4"
+    }
+  ],
+  "n_past_design": 32,
+  "n_past_audit": 33,
+  "n_unique_fitting_labels": 3371,
+  "n_unique_historical_labels": 3436,
+  "audit_ids_sha256": "74bf26dfb96c251543d837ed2d920f413d0852292c6ed098792c8f3305ee9f45",
+  "design_ids_sha256": "2c1fe9f804c997c745583194bb9274c1c95d71b32c078c428d10fa1a2df2cb7b",
+  "reference_sha256": "3d3719d281a73bdc99250bee1d3116eb735eccad0daa0c3820bf9ae7ea259f1e",
+  "training_ids_sha256": "85ab94192cd48363f42f688130cd57a2630fde869e03e4afb3e6a5e23ea1654b",
+  "next_batch_not_parsed": true,
+  "single_expert_selector_sha256": null
+}

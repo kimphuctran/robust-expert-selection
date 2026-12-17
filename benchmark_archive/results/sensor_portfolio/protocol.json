@@ -1,0 +1,42 @@
+{
+  "status": "exploratory chronological replay on previously examined target cohorts",
+  "context": "three baseline-margin terciles among union disagreements; thresholds fitted on past design role only",
+  "expert_choice": "private randomized choice independent of outcome given frozen context and input mapping",
+  "context_radius": 0.03,
+  "mechanism_radius": 0.01,
+  "required_disagreement_coverage": 0.5,
+  "conditional_prior_total_mass": 1.0,
+  "context_prior_per_cell": 0.5,
+  "reference_window_candidates": [
+    2,
+    4
+  ],
+  "reference_window_selection": "mean next-batch DESIGN-role error over prequential stages5-7; smaller window wins exact ties",
+  "development_stage4": "baseline fallback; no independent past reference from batches4+ exists",
+  "target_batches": [
+    8,
+    9,
+    10
+  ],
+  "seed": 2026112708,
+  "audit_delta_all_stages": 0.05,
+  "audit": "conditional scalar DKW confidence band for7 frozen policies; marginal Clopper-Pearson box; half delta to each part",
+  "audit_scope": "conditional iid reference sensitivity; no established inclusion of natural future law",
+  "candidate_methods": [
+    "shared_robust",
+    "separate_robust",
+    "empirical_matched",
+    "confidence_matched",
+    "uniform_matched",
+    "design_selected_single_matched",
+    "development_selected_single"
+  ],
+  "matching": "first six candidates have identical contextwise probability of non-baseline use; selected development single uses full activity",
+  "outcome_support": "all physically feasible shared-baseline zero-one contrast profiles: zero or a nonempty same-sign subset",
+  "future_rule": "write gate and audit lock before opening each target prediction matrix",
+  "no_new_labels": true,
+  "created_utc": "2026-11-27T15:07:12.884864+00:00",
+  "runner_sha256": "aa80b266fb451442bc49cd3f73d8c3df8c8c7b4f0d762a45a212ead29d8f88ae",
+  "core_sha256": "72f56dc3a7da47cef5b7a2eaaa95dcd83836813ca3688c52a2d3ee96bebc6349",
+  "audit_sha256": "716cadf50261094236838263827d359a8d615e38ed04bfd4ad473f0a232d365d"
+}

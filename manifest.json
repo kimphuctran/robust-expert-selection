@@ -1,0 +1,661 @@
+{
+  "article_title": "Robust expert selection under dependence uncertainty",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 30,
+      "sha256": "22bc478fc0eb97818e8c2efd9a6c8f9dce55490bdd8074a3f2b6b8653c5c12d5"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 845,
+      "sha256": "559dd5a1865a94c9e0d3a96005d260c5ebd753f40941bc25e60bfb50d3c9349d"
+    },
+    {
+      "path": "benchmark_archive/code/civilcomments_benchmark.py",
+      "bytes": 20589,
+      "sha256": "ab0a53df52d912dcfe68d412cd565651343a5d6cd21bf4c4a23dfa969fb62915"
+    },
+    {
+      "path": "benchmark_archive/code/core.py",
+      "bytes": 8341,
+      "sha256": "c209ef0efc16bb61ed70f7b3a2dc8a26acf317e947fff854e90a53bbacd49f08"
+    },
+    {
+      "path": "benchmark_archive/code/download_benchmarks.py",
+      "bytes": 10163,
+      "sha256": "9891e956109fb90f9445c03ae5893f489defb35a39b5b202c9befd9434ffee15"
+    },
+    {
+      "path": "benchmark_archive/code/gas_benchmark.py",
+      "bytes": 27271,
+      "sha256": "578edafd8a8cbd98c324b530df9036d0cadbb00e1aaafdc0157bd32374a449eb"
+    },
+    {
+      "path": "benchmark_archive/code/interval_certificate.py",
+      "bytes": 8230,
+      "sha256": "70bc6dbab9038542777f282a979f697874f5f00a4c08806c46ae4d3353f06185"
+    },
+    {
+      "path": "benchmark_archive/code/portfolio_audit.py",
+      "bytes": 4672,
+      "sha256": "716cadf50261094236838263827d359a8d615e38ed04bfd4ad473f0a232d365d"
+    },
+    {
+      "path": "benchmark_archive/code/portfolio_core.py",
+      "bytes": 12416,
+      "sha256": "72f56dc3a7da47cef5b7a2eaaa95dcd83836813ca3688c52a2d3ee96bebc6349"
+    },
+    {
+      "path": "benchmark_archive/code/run_sensor_portfolio.py",
+      "bytes": 17061,
+      "sha256": "aa80b266fb451442bc49cd3f73d8c3df8c8c7b4f0d762a45a212ead29d8f88ae"
+    },
+    {
+      "path": "benchmark_archive/code/run_sensor_portfolio_models.py",
+      "bytes": 21124,
+      "sha256": "fbb5c40acaf5e0658f67c6b917463d833ba8d6c18e4d8eadf59cce78f3fffd75"
+    },
+    {
+      "path": "benchmark_archive/code/strict_advantage_threshold.py",
+      "bytes": 10077,
+      "sha256": "9a9dab69c049984173e88f809837dc24fc752a7323fb65aad9ed0c896726e161"
+    },
+    {
+      "path": "benchmark_archive/data/benchmark_provenance.json",
+      "bytes": 16109,
+      "sha256": "c1f515d953be46b3a8abc358aef2439753b7f003139739bc95b4c16a7b842cdf"
+    },
+    {
+      "path": "benchmark_archive/manifest.json",
+      "bytes": 16020,
+      "sha256": "9b4c2e2c32f5cd47baa67354fb3680dd2b7d7edac178249129139d90f8b62333"
+    },
+    {
+      "path": "benchmark_archive/requirements.lock.txt",
+      "bytes": 94,
+      "sha256": "15fce557268a74b40c0589cb9f383609886aba66dab8fa2972de33a5ef553d4c"
+    },
+    {
+      "path": "benchmark_archive/requirements.txt",
+      "bytes": 80,
+      "sha256": "6c8651ffb8fcf11239a2702a58156754af5a0844d588602956e7fab586687c75"
+    },
+    {
+      "path": "benchmark_archive/results/civilcomments_gate_lock_seed17.json",
+      "bytes": 5991,
+      "sha256": "55872e44a0428771d03fce5acbf73eef843a39b6f2e9720b1034e08ba26d5a20"
+    },
+    {
+      "path": "benchmark_archive/results/civilcomments_predictions_seed17.npz",
+      "bytes": 2772822,
+      "sha256": "d9bf73ab52011dc923dffefd6792985927c498bae2c7fada6af6f272da1abb17"
+    },
+    {
+      "path": "benchmark_archive/results/civilcomments_protocol.json",
+      "bytes": 1989,
+      "sha256": "e19b279f40149fe379466f122387ef552b1c3c1727c921f4e1dfeaff3775bc3a"
+    },
+    {
+      "path": "benchmark_archive/results/civilcomments_shift.csv",
+      "bytes": 813,
+      "sha256": "454c350b57d6ab0d71e56d757978295ad970ee8decd89813836162a6d162682a"
+    },
+    {
+      "path": "benchmark_archive/results/civilcomments_splits.json",
+      "bytes": 186,
+      "sha256": "f1cc6fd48e739f2f23d48056b8850a73fede56b783cd4147797b6b34d19e2891"
+    },
+    {
+      "path": "benchmark_archive/results/civilcomments_summary.csv",
+      "bytes": 37927,
+      "sha256": "44fb92cedd55b05516055c73740c83261b32180a05f6acacd34a120afa167bcc"
+    },
+    {
+      "path": "benchmark_archive/results/civilcomments_training.csv",
+      "bytes": 322,
+      "sha256": "ad7758082fba002957319281ed0425b12c11ea6b735b03e71de97d4ed0c1ad03"
+    },
+    {
+      "path": "benchmark_archive/results/gas_batch_class_counts.csv",
+      "bytes": 448,
+      "sha256": "e3c7f7d7a106616c4a157507a89ee979f5890e53bc3929ac406af1678a74e166"
+    },
+    {
+      "path": "benchmark_archive/results/gas_context_counts.csv",
+      "bytes": 20611,
+      "sha256": "996879d90db09a329a547d7f10adbc5d18d2ecb8da31b3c4cf4d308f9e6dab4d"
+    },
+    {
+      "path": "benchmark_archive/results/gas_frozen_designs.json",
+      "bytes": 197763,
+      "sha256": "51041eb9cb584f66adc96adf3072d29a78b1ab3c0826b4ed3d9c41f63bea94c9"
+    },
+    {
+      "path": "benchmark_archive/results/gas_gates.csv",
+      "bytes": 45235,
+      "sha256": "36d98e040f9b62b5595d0bd608803f1620a2f01ea4ca93b5638bc7b33e1b1906"
+    },
+    {
+      "path": "benchmark_archive/results/gas_metrics.csv",
+      "bytes": 415510,
+      "sha256": "9f2724090b06ef5cf04b7c3df8bff3641b7cf91814b58b101dcb177839b32a93"
+    },
+    {
+      "path": "benchmark_archive/results/gas_predictions.csv.gz",
+      "bytes": 2434118,
+      "sha256": "c17cef1c2d9ff37b3bf38a9708134edd006e365e340bd188473b2cf45d128413"
+    },
+    {
+      "path": "benchmark_archive/results/gas_protocol_lock.json",
+      "bytes": 2960,
+      "sha256": "734544c3f2218e0e75b66d1f819b27f70470742525f20680244594dda13e8e48"
+    },
+    {
+      "path": "benchmark_archive/results/gas_radius_diagnostics.csv",
+      "bytes": 5135,
+      "sha256": "4bac82cb7664f49cd1b345d981c5119efcd6dfe3c2af0547d3e5a2ebfb9e7f46"
+    },
+    {
+      "path": "benchmark_archive/results/gas_summary.json",
+      "bytes": 1543,
+      "sha256": "21d3bc4d95106746970bcf7050b36839aae80b368f384cf98ad0ab3339406025"
+    },
+    {
+      "path": "benchmark_archive/results/gas_validation.json",
+      "bytes": 602,
+      "sha256": "d355244aadcad1c0e896eb5e762e70f2228414870c13f93347e7d9132e9b8b76"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio/development_window_comparison.csv",
+      "bytes": 2679,
+      "sha256": "f6ac782d6c05d345ea82edf7489bba2b0f911c35f35467a0f842635e798d0f7d"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio/diagnostics.csv",
+      "bytes": 866,
+      "sha256": "ef207cde389b3184aebcfd6983c066c3e1236c4e4dafc5fef9923a450cc11fa1"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio/metrics.csv",
+      "bytes": 8329,
+      "sha256": "20864e690fda58ef854718d800cd2641dd039f2aeb099637a2638bfd8cb5580d"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio/protocol.json",
+      "bytes": 2021,
+      "sha256": "35bf1cc0d5cd4d67843143f9cac51c745e7ff73091c99097a0b17298f56afa61"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio/report_metrics.csv",
+      "bytes": 10590,
+      "sha256": "a674b514c6126d85f5ec1ab92c4d231d3dfa39341b1ef5103d2b21d5f54d9cea"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio/report_schema.json",
+      "bytes": 298,
+      "sha256": "27b270af11cd3536701eb8805b062e3ea8170e122f318e5d371783dddd5078ba"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio/row_predictions.csv.gz",
+      "bytes": 28093,
+      "sha256": "220d451d240d7fe10d6287f3142508c0053b50780de97c4c52f263be6ac8c52e"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio/selected_reference_window.json",
+      "bytes": 695,
+      "sha256": "61ab435484da8c6eb65ab4b7ac7a686bf112518b23728296497a07e1f61e5d96"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio/stage_08_policy_lock.json",
+      "bytes": 59605,
+      "sha256": "45aa416a75ee9709186d7628a9538252e465e2447ac5953f2f2367a74bdd1eba"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio/stage_09_policy_lock.json",
+      "bytes": 45770,
+      "sha256": "645906246ac4ba621413ef391d39a2d17974abc3d37eefe1d688296f87539674"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio/stage_10_policy_lock.json",
+      "bytes": 24201,
+      "sha256": "0d9d0ab58f696693332c40ea34e985036d10b8143f999968bc69ee8aaf58d4c6"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/development_metrics.csv",
+      "bytes": 14571,
+      "sha256": "3bd747c0f3b1cb38a94832eadd93703445447a194ceea079b2197cbd1fd636c9"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/development_model_selection_scores.csv",
+      "bytes": 492,
+      "sha256": "3b119f40a595c3ccb64a573952ac9b16cf64c7f3f74fb80e216e56a03f42674a"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/development_pairwise_overlap.csv",
+      "bytes": 8398,
+      "sha256": "e9d0f51636b6d7ee70379f1132b52f6e99d16923fe63a79a46af29a789340a2c"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/development_training_support.csv",
+      "bytes": 2801,
+      "sha256": "676355bb9aa271017a39255d6ba5b9a4e1484225ed51d5005974543997fe9076"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/development_validation.json",
+      "bytes": 2092,
+      "sha256": "ad03a6b25e75f45723039b7a2fcdff72d592953566f6c5adea1a57e5aa8a85b7"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/prediction_schema.json",
+      "bytes": 1581,
+      "sha256": "f928a53ccf7e75f5066adc020334467b0568032840bd01ed74cf9bb35f249f61"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/protocol.json",
+      "bytes": 3935,
+      "sha256": "6b25fd4f9b63e4fa836750d4e261590274e465dacfa6f93275cc45f8251c8f07"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/reference_window_counts.csv",
+      "bytes": 1485,
+      "sha256": "e542ef9566e40fa90a930aaf0b9fa90478f54ff89e0c18d37483e32dcce8df2f"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/selected_single_expert.json",
+      "bytes": 2092,
+      "sha256": "4ac6dd6b88597c44d7c0d1934adbeefdf2a46ef2ae560a6dc660eba31744ed0f"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_04_development.npz",
+      "bytes": 44136,
+      "sha256": "782a908dcfe5523a1a65863384b89ea90d5cac206a937a338c8722c49711bb8f"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_04_model_lock.json",
+      "bytes": 2590,
+      "sha256": "02f4a56f7fa5face3167fd0a3e941c259f662e8923bd9df8392fc797202326e1"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_04_reference.npz",
+      "bytes": 3485,
+      "sha256": "88f69abf36367001279e192f6be4c3b21558ed68ceed86e9f365b13207e83aed"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_04_training_ids.npz",
+      "bytes": 47812,
+      "sha256": "af312afcfb61eca107b5db0018fbce826adce219d26cea68e0aacdca335d0c06"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_05_development.npz",
+      "bytes": 53906,
+      "sha256": "b63ad4ee2e268391595b6a95b1249c394afa3ad664da06207ec759512533eff2"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_05_model_lock.json",
+      "bytes": 2647,
+      "sha256": "91ea533f56a494098c4203ce13349faf03b36c90630a6e62d691ffdc84921077"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_05_reference.npz",
+      "bytes": 20445,
+      "sha256": "3d3719d281a73bdc99250bee1d3116eb735eccad0daa0c3820bf9ae7ea259f1e"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_05_training_ids.npz",
+      "bytes": 46397,
+      "sha256": "85ab94192cd48363f42f688130cd57a2630fde869e03e4afb3e6a5e23ea1654b"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_06_development.npz",
+      "bytes": 695326,
+      "sha256": "bea0137389f02c64232f12c70678626fda79eca48e8ffb329fd860af2dfd9ddd"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_06_model_lock.json",
+      "bytes": 2699,
+      "sha256": "ba78d9844a96464baf4e80e3ace4f13054f8167e361bf1ee8c8fb9407a7a15f4"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_06_reference.npz",
+      "bytes": 48432,
+      "sha256": "9532374d7ddd3672efee8b7a5d0ca60145f3172487ff3669b0d73ddeefe1993c"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_06_training_ids.npz",
+      "bytes": 43331,
+      "sha256": "5be7e7c2b98c45b7c7e091fcdf18a2131f913b9b8bde49c97971d3223009d0e8"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_07_development.npz",
+      "bytes": 1193758,
+      "sha256": "decd528bc24fe1c76cb891e2d63ca8f82c8b3efe992b2551c7d0c106a134b475"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_07_model_lock.json",
+      "bytes": 2772,
+      "sha256": "6999022e499bbb4223aac169b6cbecd75ec146a2effe7d023abc26fc6cf6b121"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_07_reference.npz",
+      "bytes": 326212,
+      "sha256": "38b7190a1abd4dad47368aea14fe4423d22648460b6a20713d22184359334206"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_07_training_ids.npz",
+      "bytes": 59491,
+      "sha256": "cf3b4f7cebba3b9f1b170fa92224e8a2a0e126ea980f4c0e1d1e1f4327ea9cbc"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_08_model_lock.json",
+      "bytes": 2889,
+      "sha256": "2fb46e95acb3f47cb2666f1370402ee84d88211261a6aeab7f5b8cc35df197f3"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_08_reference.npz",
+      "bytes": 784852,
+      "sha256": "5ff291e51bcd8a16700f7539cef065d580014778856ac7418c34b28b4316ef47"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_08_target.npz",
+      "bytes": 103218,
+      "sha256": "4cff7d0f60b5fe47ebc39cd69931bea75d1e5cfea348e225d3b567bf3ca46638"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_08_training_ids.npz",
+      "bytes": 85054,
+      "sha256": "705de8ed48ca8d7fffe88ad80dedf0c647fd306072d7fa7200e276e08fbaded1"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_09_model_lock.json",
+      "bytes": 2943,
+      "sha256": "033a0bf2922a8550048d60432490db70432eec86884230648fe6427eb845b9b9"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_09_reference.npz",
+      "bytes": 825512,
+      "sha256": "2f40289e58563292f6ea5b6c1cd205606969fb4a924b4d1a3991f59c183232a4"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_09_target.npz",
+      "bytes": 159309,
+      "sha256": "2473a46d5f974869e111758147f4f37fc71f09d5c552bab03246537d160ba790"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_09_training_ids.npz",
+      "bytes": 83516,
+      "sha256": "c37f7c614855e77be45c9b74a24d10a051f1ac4e394f165e4d8646a6996bc655"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_10_model_lock.json",
+      "bytes": 3002,
+      "sha256": "955287b10430e45fa4e0e3df27c41d6566652ed0546f86f56bfd8c6e03d79a56"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_10_reference.npz",
+      "bytes": 882516,
+      "sha256": "3b07a4e31089ee24de08b775c8d9f18e4d2bb1797347032703641634546f450f"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_10_target.npz",
+      "bytes": 1181207,
+      "sha256": "95fe46b6f9bdb884e0ab9838c57f1cf554a8702f1a6f92f1bdc1e29c2414f6f2"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/stage_10_training_ids.npz",
+      "bytes": 81431,
+      "sha256": "e351cb7ccba3d35649bab30212afd730ea3c2439659c9e3e6e760f6239a496f5"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/target_pooled_metrics.csv",
+      "bytes": 613,
+      "sha256": "27094c9d84e1f8d3a4e30f67c9358fc5738b03bf4d3a6ece59aa72d2f061e772"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/targets_metrics.csv",
+      "bytes": 6936,
+      "sha256": "4b27a26d7c5cdb30cb22f5ab783842fe5a08962d9a73c4589c0a9c3e8d5d1524"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/targets_pairwise_overlap.csv",
+      "bytes": 6249,
+      "sha256": "575c4284d45f2c6b7c396804cb327ef9e320a79182b6529c6cd85e92302e1682"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/targets_training_support.csv",
+      "bytes": 2889,
+      "sha256": "6c00d0dab906dc6f7bc97190468c637592abba8cf86c969d753c423d8b51b7ca"
+    },
+    {
+      "path": "benchmark_archive/results/sensor_portfolio_models/targets_validation.json",
+      "bytes": 1624,
+      "sha256": "354eb9ebecf73c0d959c946e526a17e46e9d8becce0eef3a500487930d1116e8"
+    },
+    {
+      "path": "calibrated_environments.py",
+      "bytes": 9124,
+      "sha256": "eb9bb5b5c0ac131ed8aec5ee7853fc0f87060273825da6ffab8fcbd6cbf0856b"
+    },
+    {
+      "path": "calibration_diagnostics.py",
+      "bytes": 13280,
+      "sha256": "30e6380aa8c32b2169bdd048774d0ca81151d22da3c3d9633800f1c2201724c3"
+    },
+    {
+      "path": "exact_binomial_regions.py",
+      "bytes": 1454,
+      "sha256": "23d8c3991e847c844287da4a13ec61063ab6baa02d013d29fc9fcf3d23115bc1"
+    },
+    {
+      "path": "figures/evaluation_extensions.pdf",
+      "bytes": 21142,
+      "sha256": "3b732add5b83db2e2cea9fcbd5e16278d31c09345a124ad43afcfb4413596ede"
+    },
+    {
+      "path": "figures/evaluation_extensions.png",
+      "bytes": 75699,
+      "sha256": "289baed0e49bdbf97f433dca9bc965ee4cabde829ebec1e591df0fb7084fe4c9"
+    },
+    {
+      "path": "figures/model_sensitivity.pdf",
+      "bytes": 20393,
+      "sha256": "2880d5d2a42b5e964799f2da50ce19796a4ff1c25dea730135e8f172b3c60d6d"
+    },
+    {
+      "path": "figures/model_sensitivity.png",
+      "bytes": 118957,
+      "sha256": "9012c4a49b5783e0328c5655f2a9abb73b9c680c33b8e24134e80b328f3b2c74"
+    },
+    {
+      "path": "model_sensitivity.py",
+      "bytes": 5558,
+      "sha256": "8a775399066c3424c24cfad0fa88261ba791ba802fff9b3b950ccd9000e85f73"
+    },
+    {
+      "path": "public_diagnostic_mechanisms.py",
+      "bytes": 10372,
+      "sha256": "a03cc419c608f3faeef458d8dccab2ade64df320ecd23e97d3c252ccf11af5f0"
+    },
+    {
+      "path": "render_evaluation.py",
+      "bytes": 3092,
+      "sha256": "5f13f48b9b2127e5883f66e017ad6110b5fb1444283f7447a4ae7e49aaeb8639"
+    },
+    {
+      "path": "render_extensions.py",
+      "bytes": 2514,
+      "sha256": "a8d6c758da6b4ad3a7079d25f5777fb24bda8f72cc1c092750503ca55e01e807"
+    },
+    {
+      "path": "replay_public_diagnostics.py",
+      "bytes": 6733,
+      "sha256": "352e3e980db03c4d372689e8c0961718a99afe9cb465a4142877e88134d77f6e"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 94,
+      "sha256": "49272a5505a230c013c216275d24d5e04c6546b31f76cd1e162b3a7228ef3e62"
+    },
+    {
+      "path": "resource.json",
+      "bytes": 3687,
+      "sha256": "58ea0788844789db63ae1fff9320859801df459562f46c27eafbf12aa3ea85ae"
+    },
+    {
+      "path": "results/binomial_calibration_protocol.json",
+      "bytes": 536,
+      "sha256": "bcfb982c37a48efe2ac15451b9e7cd7105e1c24d7c7ba1c7f9aa3c89d0cce363"
+    },
+    {
+      "path": "results/binomial_calibration_repetitions.csv",
+      "bytes": 175971,
+      "sha256": "60acc71db91dc580f59fc6d1e2e7a668b7b8df0a6fef399a8d0e5f32a47f8c0d"
+    },
+    {
+      "path": "results/binomial_calibration_summary.json",
+      "bytes": 3293,
+      "sha256": "87e21e36106ebd530e09ced361d2cfa19e9271b2f635db2ca3e3a9372aac958c"
+    },
+    {
+      "path": "results/calibration_diagnostics.json",
+      "bytes": 16313,
+      "sha256": "e8df78d28b61071f5991f443c010e497a4eef6a011469513a40fc59b0bcc0924"
+    },
+    {
+      "path": "results/calibration_diagnostics_repetitions.csv",
+      "bytes": 732338,
+      "sha256": "34ffc9591e0c44dcab535ef6d2cde74b5ffd8e3e8b85ef3cc79d5e126e3dfd7c"
+    },
+    {
+      "path": "results/calibration_diagnostics_samples.npz",
+      "bytes": 1904953,
+      "sha256": "a6fc53db53055a4d3aa182f06817c2986641e28db14524e4cc19633607b70063"
+    },
+    {
+      "path": "results/calibration_orders.json",
+      "bytes": 127992,
+      "sha256": "fd8faf23b104b2740308cd67f8314ba0fb607f0d714398f2dad6c4984ff8cf70"
+    },
+    {
+      "path": "results/calibration_protocol.json",
+      "bytes": 1159,
+      "sha256": "aea767205370be315db8424eeb3b13e890819e664ffe45f0f0c4c104b82db906"
+    },
+    {
+      "path": "results/calibration_repetitions.csv",
+      "bytes": 228063,
+      "sha256": "a674bf62564ad1b95a3f446829785b3f37cf9649ed1ec7573de0fa1a24ece971"
+    },
+    {
+      "path": "results/calibration_summary.json",
+      "bytes": 3770,
+      "sha256": "84fd3b4116917c4dd63ec15423765a2d173d01cb2f10776960073377fb685e77"
+    },
+    {
+      "path": "results/calibration_table_rows.tex",
+      "bytes": 411,
+      "sha256": "645a186aa6c1c91a492ea9c6255a169b82b36cca4eaa235038ccee1f5da0cc7e"
+    },
+    {
+      "path": "results/crossing_marginal_curve.csv",
+      "bytes": 64593,
+      "sha256": "92a4355dac9a74582bf16a3f7e5b47942941b771e41a6c31674628603fa40579"
+    },
+    {
+      "path": "results/environment_catalogue_0.npz",
+      "bytes": 724501,
+      "sha256": "86b5e01e07a11ff459991404070f886f5f1ceb32d4497d477b16945c8bf3b2c9"
+    },
+    {
+      "path": "results/environment_catalogue_1.npz",
+      "bytes": 737683,
+      "sha256": "18aa5da94b1a7dc3f29d2a470375dc7a5efe7d8895314a12d778ba292d8d9ddb"
+    },
+    {
+      "path": "results/model_sensitivity.json",
+      "bytes": 9708,
+      "sha256": "00f7c6f05bcf6348815822c44e5d819feccfef7195645ce302a8de1871a4a0ff"
+    },
+    {
+      "path": "results/public_diagnostic_mechanisms.csv",
+      "bytes": 916,
+      "sha256": "b7466ade4bf49aa317a2c604f5c5da6d19dcba44328855899bbd731759c83d0c"
+    },
+    {
+      "path": "results/public_diagnostic_mechanisms.json",
+      "bytes": 20028,
+      "sha256": "32d0e92240afe6efabd9596d179a0052fe8d3ed5f50464742a2b041ade3e3867"
+    },
+    {
+      "path": "results/public_diagnostics_recomputed.csv",
+      "bytes": 634,
+      "sha256": "938faf9ad2aa9dc67a956f472d4c57be6c42ea5e15a4ea2dbe4e312bea85d96d"
+    },
+    {
+      "path": "results/public_diagnostics_validation.json",
+      "bytes": 2465,
+      "sha256": "d5dafdc2d577fa7177ea03cf11b0610e89ff14ff34b401f401453fa4e8411768"
+    },
+    {
+      "path": "results/risk_coverage_frontiers.csv",
+      "bytes": 35446,
+      "sha256": "c678244f602bc7c617fcf712daff0e352c2d90b593ab625d14bdfc5d4519dd2f"
+    },
+    {
+      "path": "results/risk_coverage_protocol.json",
+      "bytes": 12169,
+      "sha256": "15d06e227efc96eae113ca96614b58d1d5792fc63c455b8ff168260714273c42"
+    },
+    {
+      "path": "results/risk_coverage_witnesses.json",
+      "bytes": 135802,
+      "sha256": "ec11bda19f75e26116b0c7327bcc1c11d1f58aebbdd6fcf0c8b664ed25842e1a"
+    },
+    {
+      "path": "results/sequential_protocol.json",
+      "bytes": 1039,
+      "sha256": "38345fcce3edb2958a1ba64b8a731d2c47ef9495f311c9554c932fb99af35d5c"
+    },
+    {
+      "path": "results/sequential_repetitions.csv",
+      "bytes": 333993,
+      "sha256": "d82f5b771159f38eeebfd4facd881fde6b6cc82eadfa835a935beac6eef43fea"
+    },
+    {
+      "path": "results/sequential_summary.json",
+      "bytes": 10747,
+      "sha256": "5b88068c2574cc3f3d8f5ec466fb071c1d0434fad21e39176cf0bc7b7bfecf6e"
+    },
+    {
+      "path": "results/sequential_validation.json",
+      "bytes": 3723,
+      "sha256": "6a4dd968cb8e7bbfcd23aec24e203771528b6b6b67a0e0c1a91ac3902a932256"
+    },
+    {
+      "path": "risk_coverage_frontiers.py",
+      "bytes": 9946,
+      "sha256": "11e600cac67ed1d6d06063643fe4a48faca6bad7351bc0499863d71791e7ea94"
+    },
+    {
+      "path": "run_binomial_calibration.py",
+      "bytes": 4353,
+      "sha256": "0465ace7400b3b679d95c5c3b0d3109e0b9c0f47829ca5d4203d8b67a5730fa7"
+    },
+    {
+      "path": "sequential_observations.py",
+      "bytes": 9916,
+      "sha256": "51336c25685b558126f59cc99081c084f52c37b3631dad5396634ec574b74c4e"
+    },
+    {
+      "path": "theory_checks.json",
+      "bytes": 1206,
+      "sha256": "e7db8e7daf7b94a7bf7f88ed8fa70de3a8648c1ab3b87efe6dd773581bee7d86"
+    },
+    {
+      "path": "theory_checks.py",
+      "bytes": 2209,
+      "sha256": "1253a5028c9d7ffe362b741eb995ba857ba503cc92ce28b491e94e99e6f18b7b"
+    }
+  ]
+}

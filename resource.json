@@ -1,0 +1,65 @@
+{
+  "resource": "Online Resource 2",
+  "article_title": "Robust expert selection under dependence uncertainty",
+  "journal": "Annals of Mathematics and Artificial Intelligence",
+  "author": "Kim Phuc Tran",
+  "affiliations": [
+    "Univ. Lille, ENSAIT, ULR 2461 – GEMTEX – Génie et Matériaux Textiles, F-59000 Lille, France",
+    "International Chair in Data Science and Explainable Artificial Intelligence, International Research Institute for Artificial Intelligence and Digital Transformation (IAD), Dong A University, Da Nang, Vietnam"
+  ],
+  "corresponding_author_email": "kim-phuc.tran@ensait.fr",
+  "orcid": "0000-0002-6005-1497",
+  "repository": "https://github.com/kimphuctran/robust-expert-selection",
+  "contents": "Numerical programs, probability-model inputs and results, frozen public-data predictions, policy locks, fitting programs and provenance for the article.",
+  "python_version_executed": "3.12.16",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0"
+  },
+  "installation": "python -m pip install -r requirements.txt",
+  "execution_directory": "The repository root or the extracted root of ESM_2.zip",
+  "full_numerical_reproduction": [
+    "python calibrated_environments.py",
+    "python run_binomial_calibration.py",
+    "python calibration_diagnostics.py",
+    "python model_sensitivity.py",
+    "python risk_coverage_frontiers.py",
+    "python sequential_observations.py",
+    "python render_evaluation.py",
+    "python render_extensions.py",
+    "python replay_public_diagnostics.py --archive-root benchmark_archive",
+    "python public_diagnostic_mechanisms.py --archive-root benchmark_archive",
+    "python theory_checks.py"
+  ],
+  "offline_public_replay": "python replay_public_diagnostics.py --archive-root benchmark_archive",
+  "figure_mapping": {
+    "figures/model_sensitivity.pdf": "Figure 1 in the main article (Fig1.pdf in the LaTeX source)",
+    "figures/evaluation_extensions.pdf": "Figure 2 in the main article (Fig2.pdf in the LaTeX source)"
+  },
+  "protocol_document": "ESM_1.pdf (Online Resource 1)",
+  "public_data_scope": "Primary public-data diagnostics replay the included frozen predictions without downloading raw text or refitting classifiers. Complete refits use the pinned downloader in benchmark_archive/code and require the original public releases. Raw datasets and auxiliary prediction seeds are not included.",
+  "provenance": "benchmark_archive/data/benchmark_provenance.json",
+  "original_benchmark_manifest": "benchmark_archive/manifest.json",
+  "data_attribution": {
+    "gas_sensor_drift": {
+      "creators": "Alexander Vergara and colleagues",
+      "doi": "10.24432/C5RP6W",
+      "source": "https://archive.ics.uci.edu/dataset/224/gas+sensor+array+drift+dataset",
+      "current_record_license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "included_material": "Derived model predictions, labels and frozen policy records; no raw sensor features.",
+      "legacy_notice": "The source description also states research-only and excludes commercial purposes; both notices are retained in the historical provenance."
+    },
+    "civilcomments_wilds": {
+      "creators": "Civil Comments dataset contributors; WILDS benchmark authors",
+      "source": "https://github.com/p-lambda/wilds/blob/main/wilds/datasets/civilcomments_dataset.py",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "included_material": "Derived model probabilities, labels and split records; no raw comment text."
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "method": "50-decimal interval evaluation of explicit analytic expressions",
+  "mechanism_radius": "0.8",
+  "fallback_loss": "0.6",
+  "mixture_loss_upper_interval": "[0.5928285890252656264914886311949333792107718492170934861, 0.5928285890252656264914886311949333792107718492170988316]",
+  "mixture_comparative_risk_upper_interval": "[-0.007171410974734373508511368805066620789228150782907583027, -0.007171410974734373508511368805066620789228150782900901115]",
+  "first_singleton_target_loss": "0.61",
+  "first_singleton_target_relative_entropy_interval": "[0.776919420981110725137070358215950018712997555556396578, 0.7769194209811107251370703582159500187129975555564126145]",
+  "second_singleton_target_loss": "0.63",
+  "second_singleton_target_relative_entropy_interval": "[0.5506612476718903874791758719977582185572836930141825161, 0.5506612476718903874791758719977582185572836930141945435]",
+  "checks": {
+    "coupling_moment_increases": true,
+    "mixture_loss_upper_below_0_593": true,
+    "first_singleton_shift_cost_below_0_777": true,
+    "second_singleton_shift_cost_below_0_551": true
+  },
+  "scope": "Explicit variational upper bound and feasible singleton lower bounds; no fitted data."
+}

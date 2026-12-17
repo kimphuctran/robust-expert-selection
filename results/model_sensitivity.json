@@ -1,0 +1,321 @@
+{
+  "crossing_reference_nonzero_masses": [
+    0.6,
+    0.3,
+    0.1
+  ],
+  "crossing_radius": 0.8,
+  "fallback_loss": 0.6,
+  "expert1_robust_loss": 0.6186677727433366,
+  "expert2_robust_loss": 0.6843249658118089,
+  "half_mixture_robust_loss": 0.5920188851682556,
+  "half_mixture_analytic_upper_bound": 0.5928285890252656,
+  "best_grid_weight": 0.535,
+  "best_grid_loss": 0.5918025582926671,
+  "maximum_kl_residual": 1.1735057370287905e-13,
+  "maximum_primal_dual_residual": 3.452793606584237e-14,
+  "uncertain_marginal_projection_cases": [
+    {
+      "error_lower": 0.4,
+      "error_upper": 0.4,
+      "disagreement_lower": 0.4,
+      "reference_constraint": "both marginal errors lie in the same interval; equality is not imposed",
+      "closed_form": 0.034917144854612024,
+      "joint_primal": 0.034917144854612364,
+      "gap": 3.400058012914542e-16,
+      "constraint_residual": 3.3306690738754696e-16,
+      "success": true,
+      "reference": [
+        0.40000000000000013,
+        0.19999999999999984,
+        0.19999999999999984,
+        0.20000000000000015
+      ],
+      "neutraliser": [
+        0.2928932232333031,
+        0.20710677676669678,
+        0.20710677676669684,
+        0.29289322323330336
+      ]
+    },
+    {
+      "error_lower": 0.4,
+      "error_upper": 0.4,
+      "disagreement_lower": 0.6,
+      "reference_constraint": "both marginal errors lie in the same interval; equality is not imposed",
+      "closed_form": 0.055079229357664544,
+      "joint_primal": 0.05507922935766449,
+      "gap": 5.551115123125783e-17,
+      "constraint_residual": 1.1102230246251565e-16,
+      "success": true,
+      "reference": [
+        0.3,
+        0.30000000000000004,
+        0.30000000000000004,
+        0.09999999999999999
+      ],
+      "neutraliser": [
+        0.1830127054532321,
+        0.31698729454676805,
+        0.3169872945467679,
+        0.18301270545323198
+      ]
+    },
+    {
+      "error_lower": 0.4,
+      "error_upper": 0.4,
+      "disagreement_lower": 0.75,
+      "reference_constraint": "both marginal errors lie in the same interval; equality is not imposed",
+      "closed_form": 0.10536051565782628,
+      "joint_primal": 0.10536051565782648,
+      "gap": 1.942890293094024e-16,
+      "constraint_residual": 4.996003610813204e-16,
+      "success": true,
+      "reference": [
+        0.22499999999999998,
+        0.37500000000000006,
+        0.37500000000000006,
+        0.024999999999999942
+      ],
+      "neutraliser": [
+        0.0833333272306716,
+        0.4166666727693284,
+        0.416666672769329,
+        0.0833333272306711
+      ]
+    },
+    {
+      "error_lower": 0.395,
+      "error_upper": 0.405,
+      "disagreement_lower": 0.4,
+      "reference_constraint": "both marginal errors lie in the same interval; equality is not imposed",
+      "closed_form": 0.03136463684436447,
+      "joint_primal": 0.03136463684436444,
+      "gap": 2.7755575615628914e-17,
+      "constraint_residual": 3.3306690738754696e-16,
+      "success": true,
+      "reference": [
+        0.39499999999999946,
+        0.2000000000000005,
+        0.20000000000000015,
+        0.20499999999999988
+      ],
+      "neutraliser": [
+        0.2936276620332577,
+        0.20637233796674243,
+        0.20637233796674231,
+        0.29362766203325763
+      ]
+    },
+    {
+      "error_lower": 0.395,
+      "error_upper": 0.405,
+      "disagreement_lower": 0.6,
+      "reference_constraint": "both marginal errors lie in the same interval; equality is not imposed",
+      "closed_form": 0.04919621255316125,
+      "joint_primal": 0.04919621255322054,
+      "gap": 5.929284840888727e-14,
+      "constraint_residual": 2.220446049250313e-16,
+      "success": true,
+      "reference": [
+        0.2949999999999999,
+        0.3000000000000001,
+        0.30000000000000027,
+        0.10499999999999987
+      ],
+      "neutraliser": [
+        0.18487215190054412,
+        0.3151278480994558,
+        0.3151278480994557,
+        0.18487215190054426
+      ]
+    },
+    {
+      "error_lower": 0.395,
+      "error_upper": 0.405,
+      "disagreement_lower": 0.75,
+      "reference_constraint": "both marginal errors lie in the same interval; equality is not imposed",
+      "closed_form": 0.09158826981036722,
+      "joint_primal": 0.09158826981036702,
+      "gap": 1.942890293094024e-16,
+      "constraint_residual": 5.551115123125783e-16,
+      "success": true,
+      "reference": [
+        0.21999999999999947,
+        0.37500000000000056,
+        0.37500000000000033,
+        0.0299999999999996
+      ],
+      "neutraliser": [
+        0.0890324334506558,
+        0.4109675665493443,
+        0.41096756654934474,
+        0.08903243345065513
+      ]
+    },
+    {
+      "error_lower": 0.39,
+      "error_upper": 0.41000000000000003,
+      "disagreement_lower": 0.4,
+      "reference_constraint": "both marginal errors lie in the same interval; equality is not imposed",
+      "closed_form": 0.028025551795309817,
+      "joint_primal": 0.028025551795309814,
+      "gap": 3.469446951953614e-18,
+      "constraint_residual": 5.551115123125783e-17,
+      "success": true,
+      "reference": [
+        0.39,
+        0.19999999999999998,
+        0.2000000000000001,
+        0.21
+      ],
+      "neutraliser": [
+        0.2943156084040441,
+        0.20568439159595592,
+        0.20568439159595586,
+        0.29431560840404414
+      ]
+    },
+    {
+      "error_lower": 0.39,
+      "error_upper": 0.41000000000000003,
+      "disagreement_lower": 0.6,
+      "reference_constraint": "both marginal errors lie in the same interval; equality is not imposed",
+      "closed_form": 0.04373099030929781,
+      "joint_primal": 0.043730990309539405,
+      "gap": 2.415984079462419e-13,
+      "constraint_residual": 5.551115123125783e-16,
+      "success": true,
+      "reference": [
+        0.2900000000000003,
+        0.2999999999999998,
+        0.29999999999999966,
+        0.11000000000000025
+      ],
+      "neutraliser": [
+        0.18658944727648477,
+        0.3134105527235151,
+        0.31341055272351503,
+        0.18658944727648513
+      ]
+    },
+    {
+      "error_lower": 0.39,
+      "error_upper": 0.41000000000000003,
+      "disagreement_lower": 0.75,
+      "reference_constraint": "both marginal errors lie in the same interval; equality is not imposed",
+      "closed_form": 0.07959150077629092,
+      "joint_primal": 0.07959150077639174,
+      "gap": 1.0082212842377203e-13,
+      "constraint_residual": 4.440892098500626e-16,
+      "success": true,
+      "reference": [
+        0.2149999999999995,
+        0.37500000000000044,
+        0.37500000000000006,
+        0.03500000000000006
+      ],
+      "neutraliser": [
+        0.09393317356458217,
+        0.40606682643541797,
+        0.40606682643541786,
+        0.09393317356458208
+      ]
+    },
+    {
+      "error_lower": 0.38,
+      "error_upper": 0.42000000000000004,
+      "disagreement_lower": 0.4,
+      "reference_constraint": "both marginal errors lie in the same interval; equality is not imposed",
+      "closed_form": 0.021966208523091783,
+      "joint_primal": 0.02196620852309203,
+      "gap": 2.463307335887066e-16,
+      "constraint_residual": 5.551115123125783e-16,
+      "success": true,
+      "reference": [
+        0.3800000000000003,
+        0.19999999999999973,
+        0.19999999999999973,
+        0.22000000000000028
+      ],
+      "neutraliser": [
+        0.29555815712366473,
+        0.20444184287633527,
+        0.20444184287633527,
+        0.2955581571236648
+      ]
+    },
+    {
+      "error_lower": 0.38,
+      "error_upper": 0.42000000000000004,
+      "disagreement_lower": 0.6,
+      "reference_constraint": "both marginal errors lie in the same interval; equality is not imposed",
+      "closed_form": 0.033964254748580745,
+      "joint_primal": 0.033964254748580766,
+      "gap": 2.0816681711721685e-17,
+      "constraint_residual": 1.1102230246251565e-16,
+      "success": true,
+      "reference": [
+        0.27999999999999986,
+        0.30000000000000016,
+        0.3000000000000001,
+        0.11999999999999994
+      ],
+      "neutraliser": [
+        0.18963571206762542,
+        0.31036428793237447,
+        0.31036428793237475,
+        0.1896357120676254
+      ]
+    },
+    {
+      "error_lower": 0.38,
+      "error_upper": 0.42000000000000004,
+      "disagreement_lower": 0.75,
+      "reference_constraint": "both marginal errors lie in the same interval; equality is not imposed",
+      "closed_form": 0.05965051134795675,
+      "joint_primal": 0.05965051134798371,
+      "gap": 2.6957602816679582e-14,
+      "constraint_residual": 5.551115123125783e-16,
+      "success": true,
+      "reference": [
+        0.20499999999999877,
+        0.3750000000000011,
+        0.37500000000000056,
+        0.044999999999999464
+      ],
+      "neutraliser": [
+        0.10195048028149582,
+        0.3980495197185047,
+        0.3980495197185045,
+        0.10195048028149502
+      ]
+    }
+  ],
+  "marginal_sensitivity": [
+    {
+      "error_half_width": 0,
+      "largest_marginal_error": 0.4,
+      "threshold_at_disagreement_0_6": 0.055079229357664544,
+      "critical_disagreement": 0.5655313823890383
+    },
+    {
+      "error_half_width": 0.005,
+      "largest_marginal_error": 0.405,
+      "threshold_at_disagreement_0_6": 0.04919621255316125,
+      "critical_disagreement": 0.605514507050517
+    },
+    {
+      "error_half_width": 0.01,
+      "largest_marginal_error": 0.41000000000000003,
+      "threshold_at_disagreement_0_6": 0.04373099030929781,
+      "critical_disagreement": 0.6434472150626893
+    },
+    {
+      "error_half_width": 0.02,
+      "largest_marginal_error": 0.42000000000000004,
+      "threshold_at_disagreement_0_6": 0.033964254748580745,
+      "critical_disagreement": 0.7131613811391136
+    }
+  ]
+}

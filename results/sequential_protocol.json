@@ -1,0 +1,30 @@
+{
+  "e": 0.4,
+  "mechanism_radius": 0.05,
+  "a_star": 0.11723430880548034,
+  "parameters": [
+    0.05,
+    0.1,
+    0.11,
+    0.125,
+    0.15
+  ],
+  "alphas": [
+    0.1,
+    0.01,
+    0.001
+  ],
+  "repetitions": 256,
+  "horizon_pairs": 250000,
+  "seed": 2026121702,
+  "rng": "NumPy default_rng with SeedSequence([seed, parameter_index, repetition])",
+  "dense_sequence": "Base-2 van der Corput v_k; b_k^-=a_star v_k; b_k^+=a_star+(e-a_star)v_k",
+  "weights": "1/[k(k+1)], not renormalised",
+  "prefix": "ceil(sqrt(n))",
+  "activation": "(k-1)^2+1",
+  "same_path_across_alphas": true,
+  "stopping_rule": "First finite-prefix sum reaching (1/alpha)*exp(1e-10); fixed lower-side tie rule.",
+  "skipping": "Only intervals whose outcome-independent upper bound is below all pending stopping thresholds are skipped; an exact multinomial sample advances their sufficient counts.",
+  "censoring": "Report restricted mean if any run reaches horizon; no censored mean is labelled an expectation estimate.",
+  "runtime_seconds": 408.16487001600035
+}

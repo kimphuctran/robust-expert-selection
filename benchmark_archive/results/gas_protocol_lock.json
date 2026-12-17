@@ -1,0 +1,80 @@
+{
+  "dataset": "UCI Gas Sensor Array Drift, dataset 224, original 10 batches",
+  "training_batches": [
+    1,
+    2,
+    3
+  ],
+  "specialist_training_batches": [
+    1
+  ],
+  "gate_design_batches": [
+    4,
+    5,
+    6
+  ],
+  "nominal_audit_batches": [
+    7
+  ],
+  "target_batches": [
+    8,
+    9,
+    10
+  ],
+  "model": {
+    "type": "StandardScaler+RBF-SVC",
+    "C": 10.0,
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "decision_function_shape": "ovr"
+  },
+  "context": "0=prediction agreement; 1,2,3=development tertiles of specialist minus baseline top-two decision margin among disagreements",
+  "kappas": [
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "epsilon_context": 0.03,
+  "epsilon_mechanism": 0.01,
+  "pseudocount_each_disagreement_outcome": 0.5,
+  "agreement_support": [
+    0
+  ],
+  "inductive_comparator_coverage": "matched exactly to robust nominal development coverage, then frozen",
+  "transductive_coverage": "exact pooled target expected coverage using target covariates only; no target labels",
+  "transductive_disagreement_coverage": "also exact target disagreement-conditional coverage with agreement routing fixed to zero",
+  "equal_budget_seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "equal_budget_matching": "445 baseline labels, class counts exactly matching specialist batch 1, sampled across source batches 1--3",
+  "audit_family_alpha": 0.05,
+  "audit_family": "all inductive frozen policy gates at all kappas for one model pair; simultaneous conditional-cell Clopper-Pearson bounds under iid within audit batch",
+  "temporal_inference": "per-batch and equal-batch summaries; no iid row confidence interval asserted for future-time performance",
+  "radius_selection": "fixed before target labels; historical manuscript radii, no target tuning",
+  "created_utc": "2026-11-26T08:03:12.350963+00:00",
+  "script_sha256": "3d024a06e165852a7a13fd5784e9df1447949ed131db27027ca89c6c1892454c",
+  "data_sha256": {
+    "batch1.dat": "f346beee8e0c5e31ac5961845b6d96a70dc1ccf799481592fb2f0d96a81952e6",
+    "batch2.dat": "07f7e94a9bf4377240f9b230d20c750932fc785d4766b6a4b7fc370a035c825a",
+    "batch3.dat": "a4c7a1a6744df32f0ca139c75c3b4dade7cc99f57a7785d28cb0f62577dd2061",
+    "batch4.dat": "bd76f86be34ffe89f46a27c6fc2b5b8c6ebfcf984dff4b3e5befc76d98034b7f",
+    "batch5.dat": "3f95cb6e4a39a94bbacd2f1984f1754c9fb5eb3221812975ad70edbcea7abaec",
+    "batch6.dat": "83348c504105a5aa5264d1209f2a5d7ba7d9c8bcae60290395f201ac4708ff95",
+    "batch7.dat": "3168cb56d5c9bc29c36184e2e73c9f3474adb3c4a893b1ce0d88b6c47698cfdb",
+    "batch8.dat": "296346b932893ea18c513e23ac5b660f35e1c499fde8254d4804a2ce8a1b4ca7",
+    "batch9.dat": "e019f11f4fa8336ab1f41f7503eb456b3679da0a84eb8032fe6cef90f0547826",
+    "batch10.dat": "30011067c7c05c2b01038f84c73af0c6f1820b622fa2b0ad89111cb4c649f791"
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "quick": false
+}

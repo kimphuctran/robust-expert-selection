@@ -1,0 +1,49 @@
+{
+  "split_sizes": {
+    "specialist_train": 445,
+    "baseline_train": 3275,
+    "gate_design": 2658,
+    "nominal_audit": 3613,
+    "target": 4364
+  },
+  "main_target_baseline_error": 0.5142071494042163,
+  "main_target_expert_error": 0.5912007332722273,
+  "matched_disagreement_kappa_0p5": [
+    {
+      "method": "robust",
+      "policy_error": 0.5626044190263997,
+      "paired_gap": 0.0483972696221834,
+      "expert_coverage": 0.1599450045829514,
+      "disagreement_coverage": 0.4999999999999999
+    },
+    {
+      "method": "empirical_context",
+      "policy_error": 0.5686966683529937,
+      "paired_gap": 0.0544895189487773,
+      "expert_coverage": 0.1599450045829514,
+      "disagreement_coverage": 0.5
+    },
+    {
+      "method": "random",
+      "policy_error": 0.5527039413382218,
+      "paired_gap": 0.0384967919340055,
+      "expert_coverage": 0.1599450045829514,
+      "disagreement_coverage": 0.5
+    },
+    {
+      "method": "expert_confidence",
+      "policy_error": 0.5854720439963337,
+      "paired_gap": 0.0712648945921173,
+      "expert_coverage": 0.1599450045829514,
+      "disagreement_coverage": 0.5
+    },
+    {
+      "method": "relative_margin",
+      "policy_error": 0.5737855178735105,
+      "paired_gap": 0.0595783684692942,
+      "expert_coverage": 0.1599450045829514,
+      "disagreement_coverage": 0.5
+    }
+  ],
+  "note": "No main requested-coverage gate has nonpositive source plug-in robust risk or an audit non-degradation bound. Dataset target batches are outside the declared empirical KL budgets."
+}

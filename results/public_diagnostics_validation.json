@@ -1,0 +1,77 @@
+{
+  "initial_gas_pair_context_kl": 0.2805464837593872,
+  "initial_gas_pair_mechanism_kl": 0.3139636698489155,
+  "initial_gas_pair_neutralisation_threshold": 0.0,
+  "civilcomments_context_kl": 0.00021808449652778016,
+  "civilcomments_mechanism_kl": 0.00029538763519234987,
+  "civilcomments_neutralisation_threshold": 0.0008935599421432566,
+  "frozen_prediction_checks": [
+    {
+      "method": "baseline",
+      "absolute_difference": 2.162714451969805e-13
+    },
+    {
+      "method": "development_selected_single",
+      "absolute_difference": 3.5560443478743764e-13
+    },
+    {
+      "method": "shared_robust",
+      "absolute_difference": 1.0769163338864018e-14
+    },
+    {
+      "method": "empirical_matched",
+      "absolute_difference": 7.610578833805448e-14
+    },
+    {
+      "method": "confidence_matched",
+      "absolute_difference": 4.637956685371591e-13
+    },
+    {
+      "method": "baseline",
+      "absolute_difference": 4.163336342344337e-17
+    },
+    {
+      "method": "robust_contextual",
+      "absolute_difference": 8.326672684688674e-17
+    },
+    {
+      "method": "confidence_matched",
+      "absolute_difference": 8.326672684688674e-17
+    }
+  ],
+  "maximum_replay_difference": 4.637956685371591e-13,
+  "inputs": [
+    {
+      "path": "results/sensor_portfolio/row_predictions.csv.gz",
+      "sha256": "220d451d240d7fe10d6287f3142508c0053b50780de97c4c52f263be6ac8c52e"
+    },
+    {
+      "path": "results/sensor_portfolio/report_metrics.csv",
+      "sha256": "a674b514c6126d85f5ec1ab92c4d231d3dfa39341b1ef5103d2b21d5f54d9cea"
+    },
+    {
+      "path": "results/gas_predictions.csv.gz",
+      "sha256": "c17cef1c2d9ff37b3bf38a9708134edd006e365e340bd188473b2cf45d128413"
+    },
+    {
+      "path": "results/gas_frozen_designs.json",
+      "sha256": "51041eb9cb584f66adc96adf3072d29a78b1ab3c0826b4ed3d9c41f63bea94c9"
+    },
+    {
+      "path": "results/gas_radius_diagnostics.csv",
+      "sha256": "4bac82cb7664f49cd1b345d981c5119efcd6dfe3c2af0547d3e5a2ebfb9e7f46"
+    },
+    {
+      "path": "results/civilcomments_predictions_seed17.npz",
+      "sha256": "d9bf73ab52011dc923dffefd6792985927c498bae2c7fada6af6f272da1abb17"
+    },
+    {
+      "path": "results/civilcomments_gate_lock_seed17.json",
+      "sha256": "55872e44a0428771d03fce5acbf73eef843a39b6f2e9720b1034e08ba26d5a20"
+    },
+    {
+      "path": "results/civilcomments_summary.csv",
+      "sha256": "44fb92cedd55b05516055c73740c83261b32180a05f6acacd34a120afa167bcc"
+    }
+  ]
+}

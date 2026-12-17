@@ -1,0 +1,38 @@
+{
+  "expert_order": [
+    "cumulative_rbf",
+    "rolling2_rbf",
+    "rolling4_rbf",
+    "cumulative_linear",
+    "cumulative_trees"
+  ],
+  "baseline": "fixed initial batches1-3, same original SVC",
+  "matrices": {
+    "prediction_experts": "n by 5 integer class labels",
+    "margin_experts": "n by 5 native top-two-score differences",
+    "score_experts": "n by 5 by 6, class order1..6; SVC/linear decision scores or ExtraTrees probabilities",
+    "paired_cost": "n by 5, expert zero-one error minus baseline zero-one error",
+    "margin_percentile_experts": "n by 5, uncalibrated design-margin empirical CDF ranks; NaN if no prior design cohort exists"
+  },
+  "roles": "fit/design/audit remain permanent for batch4+; target NPZ includes the permanent role the record may take in a later completed-batch update",
+  "reference_files": "stage_XX_reference.npz includes every past DESIGN/AUDIT record4..XX-1",
+  "target_files": "stage_08_target.npz, stage_09_target.npz, stage_10_target.npz; only open outcomes after portfolio decisions are frozen",
+  "baseline_arrays": [
+    "prediction_baseline",
+    "margin_baseline",
+    "score_baseline",
+    "margin_percentile_baseline",
+    "error_baseline"
+  ],
+  "common_arrays": [
+    "id",
+    "batch",
+    "role",
+    "y",
+    "model_names",
+    "classes"
+  ],
+  "absent_training_classes": "Raw decision scores for a missing class are -1e9; probability scores are zero. Margins use only classes fitted by the model.",
+  "scope": "exploratory chronological replay on a previously examined public dataset",
+  "newly_acquired_labels": 0
+}

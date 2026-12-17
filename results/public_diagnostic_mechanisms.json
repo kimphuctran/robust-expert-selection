@@ -1,0 +1,682 @@
+{
+  "purpose": "Describe frozen policy behaviour, observed shift and retrospective loss contributions.",
+  "counterfactual_scope": "Move all rolling-two-batch RBF selection probability to the cumulative RBF at the same activity. Target outcomes quantify the resulting loss difference; this is a retrospective decomposition, not a deployable policy-selection claim.",
+  "contrast_support_atoms": 63,
+  "radii": {
+    "context": 0.03,
+    "mechanism": 0.01
+  },
+  "stages": [
+    {
+      "stage": 8,
+      "n": 294,
+      "target_disagreement_n": 76,
+      "source_disagreement_n": 378,
+      "context_kl_on_union_disagreements": 0.5270922333590912,
+      "mechanism_kl_on_union_disagreements": 2.335845022688424,
+      "shared_error": 0.07971364996191536,
+      "empirical_matched_error": 0.08503401360544215,
+      "selected_single_error": 0.08503401360544217,
+      "retrospective_transferred_error": 0.0788633098258609,
+      "retrospective_C2_transferred_error": 0.0788633098258609,
+      "transferred_error_difference": -0.0008503401360544543,
+      "shared_target_activity": 0.2585034013605443,
+      "shared_disagreement_activity": 1.0,
+      "model_names": [
+        "cumulative_rbf",
+        "rolling2_rbf",
+        "rolling4_rbf",
+        "cumulative_linear",
+        "cumulative_trees"
+      ],
+      "standalone_target_errors": [
+        0.08503401360544217,
+        0.08163265306122448,
+        0.08163265306122448,
+        0.08843537414965986,
+        0.07142857142857142
+      ],
+      "shared_selection_mass_over_all_target_records": [
+        0.07014588864376108,
+        0.006802721088435634,
+        0.10573996874422256,
+        0.0056689342403626825,
+        0.07014588864376203
+      ],
+      "source_context_probabilities": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "target_context_probabilities_on_union_disagreements": [
+        0.8289473684210527,
+        0.06578947368421052,
+        0.10526315789473684
+      ],
+      "contexts": [
+        {
+          "context": 0,
+          "source_disagreement_records": 126,
+          "target_disagreement_records": 63,
+          "source_identical_empirical_cost_column_groups": [
+            [
+              "rolling4_rbf"
+            ],
+            [
+              "cumulative_rbf",
+              "cumulative_trees"
+            ],
+            [
+              "rolling2_rbf",
+              "cumulative_linear"
+            ]
+          ],
+          "source_empirical_mean_contrasts": [
+            -0.9761904761904762,
+            -0.9682539682539683,
+            -0.9761904761904762,
+            -0.9682539682539683,
+            -0.9761904761904762
+          ],
+          "source_smoothed_reference_mean_contrasts": [
+            -0.968503937007874,
+            -0.9606299212598425,
+            -0.968503937007874,
+            -0.9606299212598425,
+            -0.968503937007874
+          ],
+          "target_mean_contrasts": [
+            -0.6825396825396826,
+            -0.6984126984126984,
+            -0.6984126984126984,
+            -0.6507936507936508,
+            -0.6984126984126984
+          ],
+          "shared_gate": [
+            0.26914642213649465,
+            0.0,
+            0.4617071557270101,
+            0.0,
+            0.26914642213649537
+          ],
+          "empirical_gate": [
+            1.0000000000000002,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "transfer_error_change_contribution": 0.0
+        },
+        {
+          "context": 1,
+          "source_disagreement_records": 126,
+          "target_disagreement_records": 5,
+          "source_identical_empirical_cost_column_groups": [
+            [
+              "cumulative_rbf",
+              "cumulative_linear",
+              "cumulative_trees"
+            ],
+            [
+              "rolling4_rbf"
+            ],
+            [
+              "rolling2_rbf"
+            ]
+          ],
+          "source_empirical_mean_contrasts": [
+            -1.0,
+            -0.9841269841269841,
+            -0.9920634920634921,
+            -1.0,
+            -1.0
+          ],
+          "source_smoothed_reference_mean_contrasts": [
+            -0.9921259842519685,
+            -0.9763779527559056,
+            -0.984251968503937,
+            -0.9921259842519685,
+            -0.9921259842519685
+          ],
+          "target_mean_contrasts": [
+            0.0,
+            -0.2,
+            -0.2,
+            -0.2,
+            -0.6
+          ],
+          "shared_gate": [
+            0.3333333333333298,
+            0.0,
+            0.0,
+            0.3333333333333257,
+            0.33333333333334453
+          ],
+          "empirical_gate": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "transfer_error_change_contribution": 0.0
+        },
+        {
+          "context": 2,
+          "source_disagreement_records": 126,
+          "target_disagreement_records": 8,
+          "source_identical_empirical_cost_column_groups": [
+            [
+              "cumulative_rbf",
+              "rolling2_rbf",
+              "rolling4_rbf",
+              "cumulative_trees"
+            ],
+            [
+              "cumulative_linear"
+            ]
+          ],
+          "source_empirical_mean_contrasts": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -0.9920634920634921,
+            -1.0
+          ],
+          "source_smoothed_reference_mean_contrasts": [
+            -0.9921259842519685,
+            -0.9921259842519685,
+            -0.9921259842519685,
+            -0.984251968503937,
+            -0.9921259842519685
+          ],
+          "target_mean_contrasts": [
+            0.625,
+            0.75,
+            0.75,
+            0.625,
+            0.625
+          ],
+          "shared_gate": [
+            0.24999999999999742,
+            0.25000000000000955,
+            0.24999999999997874,
+            7.63327239266282e-17,
+            0.250000000000014
+          ],
+          "empirical_gate": [
+            0.9999999999999999,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "transfer_error_change_contribution": -0.0008503401360544543
+        }
+      ]
+    },
+    {
+      "stage": 9,
+      "n": 470,
+      "target_disagreement_n": 123,
+      "source_disagreement_n": 258,
+      "context_kl_on_union_disagreements": 0.712658932899162,
+      "mechanism_kl_on_union_disagreements": 4.845850621298216,
+      "shared_error": 0.2311702127659574,
+      "empirical_matched_error": 0.23191489361702128,
+      "selected_single_error": 0.23191489361702128,
+      "retrospective_transferred_error": 0.23074468085106378,
+      "retrospective_C2_transferred_error": 0.23074468085106378,
+      "transferred_error_difference": -0.0004255319148936188,
+      "shared_target_activity": 0.26170212765957446,
+      "shared_disagreement_activity": 1.0,
+      "model_names": [
+        "cumulative_rbf",
+        "rolling2_rbf",
+        "rolling4_rbf",
+        "cumulative_linear",
+        "cumulative_trees"
+      ],
+      "standalone_target_errors": [
+        0.23191489361702128,
+        0.2297872340425532,
+        0.23404255319148937,
+        0.19574468085106383,
+        0.22340425531914893
+      ],
+      "shared_selection_mass_over_all_target_records": [
+        0.00563829787234058,
+        0.005638297872340525,
+        0.005638297872340318,
+        0.002978723404255223,
+        0.24180851063829792
+      ],
+      "source_context_probabilities": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "target_context_probabilities_on_union_disagreements": [
+        0.9024390243902439,
+        0.04065040650406504,
+        0.056910569105691054
+      ],
+      "contexts": [
+        {
+          "context": 0,
+          "source_disagreement_records": 86,
+          "target_disagreement_records": 111,
+          "source_identical_empirical_cost_column_groups": [
+            [
+              "cumulative_trees"
+            ],
+            [
+              "cumulative_rbf",
+              "rolling2_rbf",
+              "rolling4_rbf"
+            ],
+            [
+              "cumulative_linear"
+            ]
+          ],
+          "source_empirical_mean_contrasts": [
+            -0.9767441860465116,
+            -0.9767441860465116,
+            -0.9767441860465116,
+            -0.9651162790697675,
+            -0.9883720930232558
+          ],
+          "source_smoothed_reference_mean_contrasts": [
+            -0.9655172413793103,
+            -0.9655172413793103,
+            -0.9655172413793103,
+            -0.9540229885057471,
+            -0.9770114942528735
+          ],
+          "target_mean_contrasts": [
+            -0.036036036036036036,
+            -0.05405405405405406,
+            -0.04504504504504504,
+            -0.1981981981981982,
+            -0.036036036036036036
+          ],
+          "shared_gate": [
+            0.0,
+            9.018430247931026e-17,
+            2.2594500174247173e-16,
+            0.0,
+            0.9999999999999998
+          ],
+          "empirical_gate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "transfer_error_change_contribution": 1.9188149463683033e-19
+        },
+        {
+          "context": 1,
+          "source_disagreement_records": 86,
+          "target_disagreement_records": 5,
+          "source_identical_empirical_cost_column_groups": [
+            [
+              "cumulative_rbf",
+              "rolling2_rbf",
+              "rolling4_rbf",
+              "cumulative_trees"
+            ],
+            [
+              "cumulative_linear"
+            ]
+          ],
+          "source_empirical_mean_contrasts": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -0.9883720930232558,
+            -1.0
+          ],
+          "source_smoothed_reference_mean_contrasts": [
+            -0.9885057471264368,
+            -0.9885057471264368,
+            -0.9885057471264368,
+            -0.9770114942528736,
+            -0.9885057471264368
+          ],
+          "target_mean_contrasts": [
+            -0.2,
+            -0.2,
+            0.0,
+            0.2,
+            -0.2
+          ],
+          "shared_gate": [
+            0.2499999999999985,
+            0.25000000000000805,
+            0.24999999999999242,
+            0.0,
+            0.2500000000000009
+          ],
+          "empirical_gate": [
+            0.9999999999999999,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "transfer_error_change_contribution": 0.0
+        },
+        {
+          "context": 2,
+          "source_disagreement_records": 86,
+          "target_disagreement_records": 7,
+          "source_identical_empirical_cost_column_groups": [
+            [
+              "cumulative_rbf",
+              "rolling2_rbf",
+              "rolling4_rbf",
+              "cumulative_linear",
+              "cumulative_trees"
+            ]
+          ],
+          "source_empirical_mean_contrasts": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "source_smoothed_reference_mean_contrasts": [
+            -0.9885057471264368,
+            -0.9885057471264368,
+            -0.9885057471264368,
+            -0.9885057471264368,
+            -0.9885057471264368
+          ],
+          "target_mean_contrasts": [
+            0.14285714285714285,
+            0.2857142857142857,
+            0.2857142857142857,
+            0.0,
+            -0.42857142857142855
+          ],
+          "shared_gate": [
+            0.20000000000001145,
+            0.2000000000000009,
+            0.19999999999999143,
+            0.19999999999999357,
+            0.20000000000000265
+          ],
+          "empirical_gate": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "transfer_error_change_contribution": -0.00042553191489361897
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "n": 3600,
+      "target_disagreement_n": 3199,
+      "source_disagreement_n": 37,
+      "context_kl_on_union_disagreements": 0.3593824818714749,
+      "mechanism_kl_on_union_disagreements": 3.489834595730442,
+      "shared_error": 0.4050833333333381,
+      "empirical_matched_error": 0.30527777777777776,
+      "selected_single_error": 0.2786111111111111,
+      "retrospective_transferred_error": 0.30406944444444456,
+      "retrospective_C2_transferred_error": 0.3275138888888894,
+      "transferred_error_difference": -0.1010138888888936,
+      "shared_target_activity": 0.8886111111111111,
+      "shared_disagreement_activity": 1.0,
+      "model_names": [
+        "cumulative_rbf",
+        "rolling2_rbf",
+        "rolling4_rbf",
+        "cumulative_linear",
+        "cumulative_trees"
+      ],
+      "standalone_target_errors": [
+        0.2786111111111111,
+        0.6661111111111111,
+        0.3194444444444444,
+        0.26694444444444443,
+        0.35305555555555557
+      ],
+      "shared_selection_mass_over_all_target_records": [
+        0.19505555555554976,
+        0.23644444444444734,
+        0.19505555555555548,
+        0.02561111111111148,
+        0.23644444444444598
+      ],
+      "source_context_probabilities": [
+        0.3246753246753247,
+        0.3246753246753247,
+        0.35064935064935066
+      ],
+      "target_context_probabilities_on_union_disagreements": [
+        0.14410753360425133,
+        0.09315411065958112,
+        0.7627383557361676
+      ],
+      "contexts": [
+        {
+          "context": 0,
+          "source_disagreement_records": 12,
+          "target_disagreement_records": 461,
+          "source_identical_empirical_cost_column_groups": [
+            [
+              "cumulative_rbf",
+              "rolling2_rbf",
+              "rolling4_rbf",
+              "cumulative_linear",
+              "cumulative_trees"
+            ]
+          ],
+          "source_empirical_mean_contrasts": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "source_smoothed_reference_mean_contrasts": [
+            -0.9230769230769231,
+            -0.9230769230769231,
+            -0.9230769230769231,
+            -0.9230769230769231,
+            -0.9230769230769231
+          ],
+          "target_mean_contrasts": [
+            -0.04338394793926247,
+            0.351409978308026,
+            0.028199566160520606,
+            -0.07158351409978309,
+            0.210412147505423
+          ],
+          "shared_gate": [
+            0.1999999999999987,
+            0.20000000000000673,
+            0.19999999999998908,
+            0.20000000000000293,
+            0.2000000000000027
+          ],
+          "empirical_gate": [
+            1.0000000000000002,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "transfer_error_change_contribution": -0.010111111111111454
+        },
+        {
+          "context": 1,
+          "source_disagreement_records": 12,
+          "target_disagreement_records": 298,
+          "source_identical_empirical_cost_column_groups": [
+            [
+              "rolling2_rbf",
+              "cumulative_trees"
+            ],
+            [
+              "cumulative_rbf",
+              "rolling4_rbf"
+            ],
+            [
+              "cumulative_linear"
+            ]
+          ],
+          "source_empirical_mean_contrasts": [
+            -0.9166666666666666,
+            -1.0,
+            -0.9166666666666666,
+            -0.8333333333333334,
+            -1.0
+          ],
+          "source_smoothed_reference_mean_contrasts": [
+            -0.8461538461538461,
+            -0.9230769230769231,
+            -0.8461538461538461,
+            -0.7692307692307693,
+            -0.9230769230769231
+          ],
+          "target_mean_contrasts": [
+            -0.37583892617449666,
+            -0.053691275167785234,
+            -0.2348993288590604,
+            -0.4228187919463087,
+            -0.26174496644295303
+          ],
+          "shared_gate": [
+            9.99074330651902e-16,
+            0.5000000000000039,
+            1.0884441096652613e-15,
+            0.0,
+            0.499999999999994
+          ],
+          "empirical_gate": [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "transfer_error_change_contribution": -0.013333333333333438
+        },
+        {
+          "context": 2,
+          "source_disagreement_records": 13,
+          "target_disagreement_records": 2440,
+          "source_identical_empirical_cost_column_groups": [
+            [
+              "cumulative_rbf",
+              "rolling2_rbf",
+              "rolling4_rbf",
+              "cumulative_trees"
+            ],
+            [
+              "cumulative_linear"
+            ]
+          ],
+          "source_empirical_mean_contrasts": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -0.8461538461538461,
+            -1.0
+          ],
+          "source_smoothed_reference_mean_contrasts": [
+            -0.9285714285714285,
+            -0.9285714285714285,
+            -0.9285714285714285,
+            -0.7857142857142857,
+            -0.9285714285714285
+          ],
+          "target_mean_contrasts": [
+            -0.3823770491803279,
+            0.07540983606557378,
+            -0.3528688524590164,
+            -0.3885245901639344,
+            -0.3344262295081967
+          ],
+          "shared_gate": [
+            0.24999999999998068,
+            0.25000000000001366,
+            0.2500000000000007,
+            3.6767831479837844e-16,
+            0.25000000000000455
+          ],
+          "empirical_gate": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "transfer_error_change_contribution": -0.0775694444444487
+        }
+      ]
+    }
+  ],
+  "pooled": {
+    "n": 4364,
+    "shared_error": 0.3644330460790147,
+    "empirical_matched_error": 0.2825389550870761,
+    "retrospective_transferred_error": 0.2810004154648954,
+    "retrospective_C2_transferred_error": 0.30034047046031276,
+    "transferred_error_difference": -0.08343263061411937
+  },
+  "maximum_row_replay_difference": 4.953815135877448e-13,
+  "inputs": [
+    {
+      "path": "results/sensor_portfolio/row_predictions.csv.gz",
+      "sha256": "220d451d240d7fe10d6287f3142508c0053b50780de97c4c52f263be6ac8c52e"
+    },
+    {
+      "path": "results/sensor_portfolio/stage_08_policy_lock.json",
+      "sha256": "45aa416a75ee9709186d7628a9538252e465e2447ac5953f2f2367a74bdd1eba"
+    },
+    {
+      "path": "results/sensor_portfolio_models/stage_08_reference.npz",
+      "sha256": "5ff291e51bcd8a16700f7539cef065d580014778856ac7418c34b28b4316ef47"
+    },
+    {
+      "path": "results/sensor_portfolio_models/stage_08_target.npz",
+      "sha256": "4cff7d0f60b5fe47ebc39cd69931bea75d1e5cfea348e225d3b567bf3ca46638"
+    },
+    {
+      "path": "results/sensor_portfolio/stage_09_policy_lock.json",
+      "sha256": "645906246ac4ba621413ef391d39a2d17974abc3d37eefe1d688296f87539674"
+    },
+    {
+      "path": "results/sensor_portfolio_models/stage_09_reference.npz",
+      "sha256": "2f40289e58563292f6ea5b6c1cd205606969fb4a924b4d1a3991f59c183232a4"
+    },
+    {
+      "path": "results/sensor_portfolio_models/stage_09_target.npz",
+      "sha256": "2473a46d5f974869e111758147f4f37fc71f09d5c552bab03246537d160ba790"
+    },
+    {
+      "path": "results/sensor_portfolio/stage_10_policy_lock.json",
+      "sha256": "0d9d0ab58f696693332c40ea34e985036d10b8143f999968bc69ee8aaf58d4c6"
+    },
+    {
+      "path": "results/sensor_portfolio_models/stage_10_reference.npz",
+      "sha256": "3b07a4e31089ee24de08b775c8d9f18e4d2bb1797347032703641634546f450f"
+    },
+    {
+      "path": "results/sensor_portfolio_models/stage_10_target.npz",
+      "sha256": "95fe46b6f9bdb884e0ab9838c57f1cf554a8702f1a6f92f1bdc1e29c2414f6f2"
+    }
+  ],
+  "code_sha256": "a03cc419c608f3faeef458d8dccab2ade64df320ecd23e97d3c252ccf11af5f0"
+}

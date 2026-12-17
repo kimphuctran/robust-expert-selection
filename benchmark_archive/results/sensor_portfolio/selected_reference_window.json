@@ -1,0 +1,18 @@
+{
+  "selected_window": 2,
+  "scores": {
+    "2": 0.18439754038031766,
+    "4": 0.18485922089739967
+  },
+  "selection_records": 1221,
+  "uses_audit_labels": false,
+  "target_matrices_opened": false,
+  "locked_utc": "2026-11-27T15:07:13.579860+00:00",
+  "runner_sha256": "aa80b266fb451442bc49cd3f73d8c3df8c8c7b4f0d762a45a212ead29d8f88ae",
+  "core_sha256": "72f56dc3a7da47cef5b7a2eaaa95dcd83836813ca3688c52a2d3ee96bebc6349",
+  "development_prediction_sha256": {
+    "5": "b63ad4ee2e268391595b6a95b1249c394afa3ad664da06207ec759512533eff2",
+    "6": "bea0137389f02c64232f12c70678626fda79eca48e8ffb329fd860af2dfd9ddd",
+    "7": "decd528bc24fe1c76cb891e2d63ca8f82c8b3efe992b2551c7d0c106a134b475"
+  }
+}

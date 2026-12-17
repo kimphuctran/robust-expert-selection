@@ -1,0 +1,56 @@
+{
+  "seed": 20261217,
+  "repetitions": 256,
+  "calibration_environments": 39,
+  "eta": 0.05,
+  "delta": 0.01,
+  "scales": [
+    0.05,
+    0.1
+  ],
+  "reference_context": [
+    0.5,
+    0.5
+  ],
+  "reference_conditional": [
+    [
+      0.42,
+      0.28,
+      0.28,
+      0.02
+    ],
+    [
+      0.36,
+      0.24,
+      0.24,
+      0.16
+    ]
+  ],
+  "sample_sizes": [
+    2000,
+    20000,
+    200000
+  ],
+  "amplitudes": [
+    0.6,
+    1.2
+  ],
+  "context_grid": [
+    0.35,
+    0.65,
+    51
+  ],
+  "tilt_grid_size": 21,
+  "disagreement_tilt_grid": [
+    -0.4,
+    0.4,
+    11
+  ],
+  "catalogue_distribution": "uniform",
+  "score_order_statistic": 38,
+  "theoretical_mean_coverage_exact": 0.95,
+  "theoretical_mean_coverage_sampled": 0.94,
+  "numerical_padding": 1e-10,
+  "interpretation": "Averages over random calibration environments and their within-environment samples. Inclusion for each calibration is enumerated over the whole independent target-environment catalogue. Joint-advantage frequencies concern the existence of some contextual route, not full coverage.",
+  "code_sha256": "eb9bb5b5c0ac131ed8aec5ee7853fc0f87060273825da6ffab8fcbd6cbf0856b"
+}

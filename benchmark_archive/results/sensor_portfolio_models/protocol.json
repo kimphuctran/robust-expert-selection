@@ -1,0 +1,82 @@
+{
+  "configuration": {
+    "status": "exploratory chronological replay on a previously examined public dataset",
+    "seed": 2026112708,
+    "development_batches": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "target_batches": [
+      8,
+      9,
+      10
+    ],
+    "baseline": "StandardScaler plus balanced RBF SVC, C=10, gamma=scale; full batches1-3 only",
+    "candidate_names": [
+      "cumulative_rbf",
+      "rolling2_rbf",
+      "rolling4_rbf",
+      "cumulative_linear",
+      "cumulative_trees"
+    ],
+    "cumulative_history": "all full initial batches1-3, then only permanent fit60% of every completed batch4+",
+    "rolling_history": "only the latest 2 or 4 completed batches; full initial batches1-3 when in-window, permanent fit60% for batch4+; no automatic historical anchor",
+    "rbf_parameters": {
+      "C": 10.0,
+      "gamma": "scale",
+      "class_weight": "balanced",
+      "decision_function_shape": "ovr"
+    },
+    "linear_parameters": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "dual": "auto",
+      "max_iter": 10000,
+      "tol": 0.0001
+    },
+    "tree_parameters": {
+      "n_estimators": 200,
+      "max_features": "sqrt",
+      "min_samples_leaf": 2,
+      "class_weight": "balanced",
+      "n_jobs": 1
+    },
+    "role_assignment": "permutation seeded by seed+batch; floor(.6*n) fit, floor(.2*n) design, remainder audit; permanent for all stages and models",
+    "reference_export": "every past design/audit record from batches4 through t-1; batch identifiers permit a predeclared window restriction",
+    "single_expert_selection": "minimize the equally weighted mean of prequential DESIGN-role error in batches4-7 among the five fixed experts; ties use declared model order",
+    "single_expert_selection_frozen": "after development batch7, before any new target8-10 prediction; selected model family is retained for all three target stages",
+    "audit_protection": "No permanent audit-role label is used for expert fitting, hyperparameters, model-family selection, score normalization or context design",
+    "score_normalization": "raw model margins plus empirical percentile relative to current past DESIGN margins; percentiles are uncalibrated ranks, not probabilities",
+    "outcome_use": "target outcomes enter reported metrics and paired-cost matrices only after candidate fitting and reference prediction locks",
+    "newly_acquired_labels": 0,
+    "portfolio_handoff": {
+      "context_rule": "three baseline-margin terciles on union disagreement, determined from design records",
+      "context_radius": 0.03,
+      "mechanism_radius": 0.01,
+      "main_minimum_disagreement_coverage": 0.5,
+      "routing": "owned by a separate shared-adversary solver; no portfolio result is implied by this model-preparation script"
+    }
+  },
+  "created_utc": "2026-11-27T14:59:56.990401+00:00",
+  "script_sha256": "fbb5c40acaf5e0658f67c6b917463d833ba8d6c18e4d8eadf59cce78f3fffd75",
+  "data_sha256": {
+    "batch1.dat": "f346beee8e0c5e31ac5961845b6d96a70dc1ccf799481592fb2f0d96a81952e6",
+    "batch2.dat": "07f7e94a9bf4377240f9b230d20c750932fc785d4766b6a4b7fc370a035c825a",
+    "batch3.dat": "a4c7a1a6744df32f0ca139c75c3b4dade7cc99f57a7785d28cb0f62577dd2061",
+    "batch4.dat": "bd76f86be34ffe89f46a27c6fc2b5b8c6ebfcf984dff4b3e5befc76d98034b7f",
+    "batch5.dat": "3f95cb6e4a39a94bbacd2f1984f1754c9fb5eb3221812975ad70edbcea7abaec",
+    "batch6.dat": "83348c504105a5aa5264d1209f2a5d7ba7d9c8bcae60290395f201ac4708ff95",
+    "batch7.dat": "3168cb56d5c9bc29c36184e2e73c9f3474adb3c4a893b1ce0d88b6c47698cfdb",
+    "batch8.dat": "296346b932893ea18c513e23ac5b660f35e1c499fde8254d4804a2ce8a1b4ca7",
+    "batch9.dat": "e019f11f4fa8336ab1f41f7503eb456b3679da0a84eb8032fe6cef90f0547826",
+    "batch10.dat": "30011067c7c05c2b01038f84c73af0c6f1820b622fa2b0ad89111cb4c649f791"
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  }
+}

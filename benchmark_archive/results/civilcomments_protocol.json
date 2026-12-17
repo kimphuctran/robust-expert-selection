@@ -1,0 +1,63 @@
+{
+  "dataset": "CivilComments-WILDS v1.0",
+  "seed_list": [
+    17,
+    29,
+    43
+  ],
+  "vocabulary": {
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 100000,
+    "min_df": 3,
+    "sublinear_tf": true
+  },
+  "classifier": {
+    "loss": "log_loss",
+    "alpha": 1e-05,
+    "max_iter": 30,
+    "tol": 0.0001,
+    "average": true
+  },
+  "baseline": "unweighted empirical risk",
+  "expert": "inverse-class-frequency weighted empirical risk",
+  "policy_train": "all official training comments; same labels and vocabulary",
+  "validation_partition": "SHA256(article_id) first eight bytes modulo 2",
+  "gate_context": "terciles of expert-minus-baseline confidence among disagreements",
+  "agreement_action": "baseline; exact paired contrast zero",
+  "coverage_denominator": "comments on which the frozen classifiers disagree",
+  "conditional_pseudocount_per_feasible_cost": 0.5,
+  "kl_context_radius": 0.03,
+  "kl_mechanism_radius": 0.01,
+  "disagreement_coverage_grid": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "main_reporting_seed": 17,
+  "main_reporting_kappa": 0.5,
+  "article_bootstrap_replicates": 1000,
+  "article_bootstrap_seed": 20261126,
+  "bootstrap_interpretation": "percentile sensitivity under exchangeable independent articles",
+  "test_protocol": "official full test split, fixed policies and inductive gates",
+  "secondary_protocol": "label-free target-budget matching on disagreements",
+  "target_metrics": [
+    "overall expected error",
+    "official sixteen-group minimum accuracy",
+    "paired error difference",
+    "overall and disagreement expert coverage"
+  ],
+  "written_utc": "2026-11-26T08:03:33.625946+00:00",
+  "source_code_sha256": "df4a2b206a048c7c1d0e03a82699194a7a5fa68a43b16f5469b1670cd770ca80",
+  "input_sha256": "5fbf41b9903e6a8f78a3c2e5ea3a659621336538a48c1be8d051d50082b5af79",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0"
+  }
+}

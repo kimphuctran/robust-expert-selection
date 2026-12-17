@@ -1,0 +1,53 @@
+{
+  "created_utc": "2026-11-27T15:00:29.094700+00:00",
+  "selected_model": "cumulative_rbf",
+  "criterion": "minimize the equally weighted mean of prequential DESIGN-role error in batches4-7 among the five fixed experts; ties use declared model order",
+  "selected_score": 0.14703235643125592,
+  "score_rows": [
+    {
+      "model": "cumulative_rbf",
+      "mean_batch_design_error": 0.14703235643125592,
+      "pooled_design_error": 0.1739824421388667,
+      "mean_batch_design_balanced_error": 0.1237840449309139,
+      "n_design_records": 1253
+    },
+    {
+      "model": "rolling2_rbf",
+      "mean_batch_design_error": 0.24636693429467876,
+      "pooled_design_error": 0.3383878691141261,
+      "mean_batch_design_balanced_error": 0.19696101111656958,
+      "n_design_records": 1253
+    },
+    {
+      "model": "rolling4_rbf",
+      "mean_batch_design_error": 0.161667126996112,
+      "pooled_design_error": 0.20271348762968874,
+      "mean_batch_design_balanced_error": 0.13826957720985142,
+      "n_design_records": 1253
+    },
+    {
+      "model": "cumulative_linear",
+      "mean_batch_design_error": 0.1585832285287678,
+      "pooled_design_error": 0.15802075019952114,
+      "mean_batch_design_balanced_error": 0.1299245585026773,
+      "n_design_records": 1253
+    },
+    {
+      "model": "cumulative_trees",
+      "mean_batch_design_error": 0.17065721148055846,
+      "pooled_design_error": 0.2298483639265762,
+      "mean_batch_design_balanced_error": 0.1530515090142225,
+      "n_design_records": 1253
+    }
+  ],
+  "uses_audit_role_outcomes": false,
+  "uses_target8_10_outcomes": false,
+  "all_five_experts_retained_for_portfolio": true,
+  "protocol_sha256": "6b25fd4f9b63e4fa836750d4e261590274e465dacfa6f93275cc45f8251c8f07",
+  "development_prediction_sha256": {
+    "4": "782a908dcfe5523a1a65863384b89ea90d5cac206a937a338c8722c49711bb8f",
+    "5": "b63ad4ee2e268391595b6a95b1249c394afa3ad664da06207ec759512533eff2",
+    "6": "bea0137389f02c64232f12c70678626fda79eca48e8ffb329fd860af2dfd9ddd",
+    "7": "decd528bc24fe1c76cb891e2d63ca8f82c8b3efe992b2551c7d0c106a134b475"
+  }
+}
