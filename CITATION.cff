@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these programs, please cite this software."
+type: software
+title: "Robust expert selection under dependence uncertainty"
+authors:
+  - family-names: Tran
+    given-names: Kim Phuc
+    orcid: "https://orcid.org/0000-0002-6005-1497"
+    affiliation: "Univ. Lille, ENSAIT, GEMTEX; Dong A University"
+repository-code: "https://github.com/kimphuctran/robust-expert-selection"
+url: "https://github.com/kimphuctran/robust-expert-selection"
+date-released: 2026-12-17
+keywords:
+  - robust optimisation
+  - dependence uncertainty
+  - expert selection
+  - relative entropy
+  - sequential testing
+abstract: >-
+  Reproducible programs, numerical probability models, simulation results,
+  frozen public-data predictions, policy locks and provenance for robust
+  contextual expert selection under dependence uncertainty.
