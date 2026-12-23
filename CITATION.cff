@@ -4,7 +4,12 @@ type: software
 title: "Robust expert selection under dependence uncertainty"
 authors:
   - family-names: Tran
+    given-names: Kim Duc
+    email: "ductk@donga.edu.vn"
+    affiliation: "Univ. Lille, ENSAIT, GEMTEX; Dong A University"
+  - family-names: Tran
     given-names: Kim Phuc
+    email: "kim-phuc.tran@ensait.fr"
     orcid: "https://orcid.org/0000-0002-6005-1497"
     affiliation: "Univ. Lille, ENSAIT, GEMTEX; Dong A University"
 repository-code: "https://github.com/kimphuctran/robust-expert-selection"

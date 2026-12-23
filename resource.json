@@ -1,14 +1,11 @@
 {
-  "resource": "Online Resource 2",
+  "resource": "Research code and reproducibility archive",
   "article_title": "Robust expert selection under dependence uncertainty",
-  "journal": "Annals of Mathematics and Artificial Intelligence",
-  "author": "Kim Phuc Tran",
   "affiliations": [
     "Univ. Lille, ENSAIT, ULR 2461 – GEMTEX – Génie et Matériaux Textiles, F-59000 Lille, France",
     "International Chair in Data Science and Explainable Artificial Intelligence, International Research Institute for Artificial Intelligence and Digital Transformation (IAD), Dong A University, Da Nang, Vietnam"
   ],
   "corresponding_author_email": "kim-phuc.tran@ensait.fr",
-  "orcid": "0000-0002-6005-1497",
   "repository": "https://github.com/kimphuctran/robust-expert-selection",
   "contents": "Numerical programs, probability-model inputs and results, frozen public-data predictions, policy locks, fitting programs and provenance for the article.",
   "python_version_executed": "3.12.16",
@@ -21,7 +18,7 @@
     "mpmath": "1.3.0"
   },
   "installation": "python -m pip install -r requirements.txt",
-  "execution_directory": "The repository root or the extracted root of ESM_2.zip",
+  "execution_directory": "The repository root or the extracted root of COR_Code.zip",
   "full_numerical_reproduction": [
     "python calibrated_environments.py",
     "python run_binomial_calibration.py",
@@ -40,7 +37,7 @@
     "figures/model_sensitivity.pdf": "Figure 1 in the main article (Fig1.pdf in the LaTeX source)",
     "figures/evaluation_extensions.pdf": "Figure 2 in the main article (Fig2.pdf in the LaTeX source)"
   },
-  "protocol_document": "ESM_1.pdf (Online Resource 1)",
+  "protocol_document": "Main manuscript: computational procedures, calibration, sequential simulation and public-data protocols are integrated into the article.",
   "public_data_scope": "Primary public-data diagnostics replay the included frozen predictions without downloading raw text or refitting classifiers. Complete refits use the pinned downloader in benchmark_archive/code and require the original public releases. Raw datasets and auxiliary prediction seeds are not included.",
   "provenance": "benchmark_archive/data/benchmark_provenance.json",
   "original_benchmark_manifest": "benchmark_archive/manifest.json",
@@ -61,5 +58,44 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "included_material": "Derived model probabilities, labels and split records; no raw comment text."
     }
-  }
+  },
+  "authors": [
+    {
+      "name": "Kim Duc Tran",
+      "email": "ductk@donga.edu.vn",
+      "affiliations": [
+        1,
+        2
+      ],
+      "credit_roles": [
+        "Methodology",
+        "Formal analysis",
+        "Software",
+        "Investigation",
+        "Validation",
+        "Writing - original draft",
+        "Writing - review & editing"
+      ]
+    },
+    {
+      "name": "Kim Phuc Tran",
+      "email": "kim-phuc.tran@ensait.fr",
+      "affiliations": [
+        1,
+        2
+      ],
+      "orcid": "0000-0002-6005-1497",
+      "corresponding_author": true,
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology",
+        "Supervision"
+      ]
+    }
+  ],
+  "corresponding_author": "Kim Phuc Tran",
+  "calculation_commit": "6ca637a697397e8acc1bdf2fd6cf5b475ff8c41a",
+  "metadata_updated": "2026-12-23",
+  "funding": "No specific funding.",
+  "competing_interests": "The authors declare no competing interests."
 }

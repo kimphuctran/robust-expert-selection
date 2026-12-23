@@ -9,13 +9,13 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 845,
-      "sha256": "559dd5a1865a94c9e0d3a96005d260c5ebd753f40941bc25e60bfb50d3c9349d"
+      "bytes": 1028,
+      "sha256": "2b814c29b89387870a4162275b0a0049f24afe5768e16dfa188f1161b5c69f67"
     },
     {
       "path": "README.md",
-      "bytes": 794,
-      "sha256": "2e740bfa5835a99c9dcd7b7b0fc2fe78758f69225d77801282528b2242330c74"
+      "bytes": 2431,
+      "sha256": "ea1b65f2b4d3f7cb8c942cb2c7f5dedde23d8f85b81ac6b698951d0144b78494"
     },
     {
       "path": "benchmark_archive/code/civilcomments_benchmark.py",
@@ -454,8 +454,8 @@
     },
     {
       "path": "docs/results-dashboard.html",
-      "bytes": 5049,
-      "sha256": "958d9a42412071b08a650524d32382624ade8531360d5b5f8b349ab31ff8fcdd"
+      "bytes": 5067,
+      "sha256": "39588121f8f07da9e0c2b06296ec6666e0c044954bcb6672ff938ebded80ce7c"
     },
     {
       "path": "exact_binomial_regions.py",
@@ -514,8 +514,8 @@
     },
     {
       "path": "resource.json",
-      "bytes": 3687,
-      "sha256": "58ea0788844789db63ae1fff9320859801df459562f46c27eafbf12aa3ea85ae"
+      "bytes": 4643,
+      "sha256": "2b59af4dacd7b897d8704ab928fff6bd1370812d6205a5bba6c98900f779bed0"
     },
     {
       "path": "results/binomial_calibration_protocol.json",
