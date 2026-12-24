@@ -13,9 +13,24 @@
       "sha256": "2b814c29b89387870a4162275b0a0049f24afe5768e16dfa188f1161b5c69f67"
     },
     {
-      "path": "README.md",
+      "path": "README.fr.md",
       "bytes": 2431,
-      "sha256": "ea1b65f2b4d3f7cb8c942cb2c7f5dedde23d8f85b81ac6b698951d0144b78494"
+      "sha256": "58c84c57549469e1cf86d6de6ad65cdf980fcecea4cc3f7aa7a58356c3476ffa"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2537,
+      "sha256": "014a1ec206a1bba983ddaa96aa569b003902985a70b6558b58cc8201616c1c2d"
+    },
+    {
+      "path": "README.nl.md",
+      "bytes": 2236,
+      "sha256": "40378a9e9200b3999ab47a57386185d4d1756fb738ac766d8bce7d9899791065"
+    },
+    {
+      "path": "README.vi.md",
+      "bytes": 2522,
+      "sha256": "f56144bbd6560cfce8d6eb2a6874fac6ec2bcd5e80a98a532951a8909fc4e233"
     },
     {
       "path": "benchmark_archive/code/civilcomments_benchmark.py",
@@ -454,8 +469,8 @@
     },
     {
       "path": "docs/results-dashboard.html",
-      "bytes": 5067,
-      "sha256": "39588121f8f07da9e0c2b06296ec6666e0c044954bcb6672ff938ebded80ce7c"
+      "bytes": 10578,
+      "sha256": "2fee4704fb813d8b99b21d058284144b41b5a4a14aff577a5981cb96d7d8d045"
     },
     {
       "path": "exact_binomial_regions.py",
